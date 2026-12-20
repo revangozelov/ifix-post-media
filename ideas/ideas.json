@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-20T05:30:00-05:00",
+ "updated": "2026-12-20T09:30:00-05:00",
  "lessons_az": [
   "Instagram-da reels (ortalama bal 1,66; 32 paylaşım) şəkildən (0,08; 25 paylaşım) xeyli güclüdür.",
-  "Eyni mətn 7 səhifəyə gedəndə nəticə sıfırdır: 7 kopyası olan 6 paylaşımın hamısı 0 bəyənmə, 0 şərh.",
-  "'İstifadə olunmuş cihazı alırıq' reelsi ən yaxşı reaksiya aldı (30 bəyənmə), amma bu cəmi 2 paylaşımdır, yəni fərziyyədir.",
-  "Cümə günləri paylaşımlar ən yaxşıdır (33 paylaşım, 1,67), çərşənbə və bazar günlərində paylaşım azdır, nəticə hələ etibarsızdır."
+  "Eyni mətn 7 səhifəyə gedəndə nəticə sıfırdır: 7 kopyası olan 6 paylaşımın hamısında 0 bəyənmə, 0 şərh, 0 paylaşma.",
+  "Facebook-da reels (0,60; 48 paylaşım) və şəkil (0,50; 34 paylaşım) demək olar eynidir, ikisi də zəifdir.",
+  "Cümə günü ən yaxşıdır (1,67; 33 paylaşım), cümə axşamı ən zəif (0,23; 53 paylaşım). Bu hələ fərziyyədir.",
+  "Sahibin səsvermələri hələ yoxdur (0 bəyənmə, 0 bəyənməmə), buna görə sevilən mövzunu hələ bilmirik."
  ],
- "experiment_az": "Növbəti reelsdə hər mağaza üçün fərqli ilk cümlə və bir yerli detal yazırıq. Müqayisə: son həftələrin 7 kopyalı paylaşımları 0 bəyənmə almışdı; indi hər mağazada ən azı 1 bəyənmə olarsa, işləyir.",
- "experiment_en": "Next week, for each reel give every store its own first caption line (the customer's problem in different words) plus one local detail (store town or Walmart location). Compare likes per store with the same-caption posts that scored 0 across 7 pages. Report the result in the next scout run.",
+ "experiment_az": "Növbəti reelslərin hamısında ilk cümlə müştərinin problemi olur (məsələn: PS5 açıqdır, amma TV siqnal yoxdur deyir), xidmət siyahısı yox. Müqayisə: Instagram reelslərinin indiki ortası 1,66-dır (32 paylaşım); yeni reelslərin orta balı 5+ paylaşımdan sonra bundan yüksək olarsa, qaydaya çeviririk.",
+ "experiment_en": "Next week every reel caption starts with the customer's problem in their own words (e.g. 'PS5 on, but the TV says no signal?'), never a service list. Compare the average score (likes + 2*comments + 3*shares) of these reels with the current Instagram reel average of 1.66 (32 posts); call it a lesson only after 5+ posts. Also keep last week's per-store first-line test running and judge it when its posts have results.",
  "ideas": [
   {
    "id": "cold-battery-shutdown",
@@ -15,16 +16,15 @@
    "title_az": "Telefon soyuqda niyə sönür",
    "hook": "Phone at 30%, then suddenly off?",
    "points": [
-    "Apple says iPhone is made to be used where the air is 0 to 35 °C (32 to 95 °F).",
-    "In cold air the battery life can drop for a while and the phone may shut off.",
-    "In the cold it might not charge, or could stop charging.",
-    "When the phone gets back to a warm place, battery life comes back.",
-    "Shutting off even in mild weather? Ask us to check it."
+    "Apple says iPhone is made to be used where the air is between 0 and 35 °C (32 to 95 °F).",
+    "Cold can temporarily shorten battery life and may make the phone turn off.",
+    "If it gets too cold, the phone might not charge or could stop charging.",
+    "A phone that shuts off in mild weather too may have a worn battery. Stop by and we will check it."
    ],
    "slot": "tue",
    "format": "video",
    "score": 8,
-   "why_az": "Qış gəlir, insanlar telefonun soyuqda sönməsindən şikayətlənir. Batareya yoxlaması xidmətinə gətirir.",
+   "why_az": "Qış gəlir, telefon soyuqda sönür. Batareya dəyişmə xidmətinə aparır.",
    "needs_az": "",
    "added": "2026-12-20",
    "used": "",
@@ -36,18 +36,67 @@
    ]
   },
   {
+   "id": "charging-port-repair",
+   "title_en": "Phone won't charge: check the port",
+   "title_az": "Təmir: Şarj portu",
+   "hook": "Phone won't charge anymore?",
+   "points": [
+    "Check the cable and adapter for damage and try another outlet.",
+    "Apple says to remove any debris from the charging port; go gently and never use metal or sharp tools.",
+    "If it still shows nothing, Apple says force restart and charge for half an hour more.",
+    "Still nothing? The port itself may need a repair."
+   ],
+   "slot": "tue",
+   "format": "real-video",
+   "score": 8,
+   "why_az": "Şarj olmayan telefon ən çox gələn şikayətdir. Şarj portu təmirinə aparır.",
+   "needs_az": "Texnik: portu açıq telefonda köhnə portun çıxarılması və yenisinin qoyulması, yaxın planda 15-20 san (müştəri məlumatı görünməsin).",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/108805"
+    }
+   ]
+  },
+  {
+   "id": "back-glass-repair",
+   "title_en": "Cracked back glass: what to know",
+   "title_az": "Təmir: Arxa şüşə",
+   "hook": "Back of your iPhone cracked?",
+   "points": [
+    "Apple says the glass can break if the iPhone is dropped on a hard surface.",
+    "Apple warns not to remove chipped or cracked glass shards without protection.",
+    "Our advice: do not pick at loose glass with bare fingers.",
+    "A repair shop can replace the cracked back glass."
+   ],
+   "slot": "tue",
+   "format": "real-video",
+   "score": 7,
+   "why_az": "Arxa şüşə çatlayanda çox adam nə edəcəyini bilmir. Arxa şüşə təmirinə aparır.",
+   "needs_az": "Texnik: çatlamış arxa şüşənin çıxarılıb yenisinin qoyulması, 15-20 san klip.",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/104942"
+    }
+   ]
+  },
+  {
    "id": "battery-health-80",
    "title_en": "What does 80% battery health mean?",
    "title_az": "Batareya sağlamlığı 80% nə deməkdir",
-   "hook": "Is your battery health under 80%?",
+   "hook": "Battery health getting low?",
    "points": [
     "Open Settings, tap Battery, then Battery Health to see maximum capacity.",
     "Maximum capacity compares your battery with how it was when new.",
-    "Apple rates iPhone 14 and earlier batteries to keep 80% of capacity at 500 full charge cycles; iPhone 15 models, 1,000 cycles.",
-    "An old battery can make the phone slow down to avoid unexpected shutdowns.",
-    "If Battery Health says it is significantly degraded, a battery replacement restores performance."
+    "Apple designs iPhone 14 and earlier batteries to keep 80% of capacity at 500 complete charge cycles under ideal conditions; iPhone 15 models, 1,000.",
+    "If health has dropped a lot, Apple says the battery can be replaced to restore full performance and capacity."
    ],
-   "slot": "tue",
+   "slot": "thu",
    "format": "video",
    "score": 8,
    "why_az": "Hər kəs faizi görür, mənasını bilmir. Batareya dəyişmə xidmətinə aparır.",
@@ -62,99 +111,22 @@
    ]
   },
   {
-   "id": "charge-stuck-at-80",
-   "title_en": "Phone stops charging at 80%",
-   "title_az": "Telefon niyə 80%-də dayanır",
-   "hook": "Charging stops at 80%? Not broken.",
-   "points": [
-    "Optimized Battery Charging may hold the charge at 80% until you need the phone.",
-    "High temperature can also limit charging.",
-    "On iPhone 15 and later a charge limit setting may be the cause, and you can change it.",
-    "If it will not charge at all, clean the port, try another cable and adapter, and restart."
-   ],
-   "slot": "tue",
-   "format": "video",
-   "score": 7,
-   "why_az": "Çoxları bunu nasazlıq sanır. Əsl nasazlığı ayırd etməyi öyrədir, port təmizliyinə yönəldir.",
-   "needs_az": "",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "Apple Support",
-     "url": "https://support.apple.com/108805"
-    }
-   ]
-  },
-  {
-   "id": "new-iphone-quick-start",
-   "title_en": "Moving to a new iPhone without losing anything",
-   "title_az": "Yeni iPhone-a keçid",
-   "hook": "New iPhone? Do this before you wipe",
-   "points": [
-    "Update both phones, and keep the old one on Wi-Fi with Bluetooth on.",
-    "Check that recent iCloud changes have synced before you start.",
-    "Hold the new phone near the old one and follow the prompts (Quick Start).",
-    "Keep both phones plugged in until the transfer finishes.",
-    "Old phone cracked or not charging? Have it checked before you move your data."
-   ],
-   "slot": "tue",
-   "format": "video",
-   "score": 8,
-   "why_az": "Milad hədiyyələrindən sonra çox adam yeni telefon alır. Köhnə telefonun ekran və ya şarj təmirinə yönəldir.",
-   "needs_az": "",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "Apple Support",
-     "url": "https://support.apple.com/102659"
-    }
-   ]
-  },
-  {
-   "id": "dead-phone-wait-30",
-   "title_en": "Dead phone: wait before you panic",
-   "title_az": "Ölü telefon: tələsməyin",
-   "hook": "Dead phone? Try this first.",
-   "points": [
-    "Check the cable and adapter for damage and make sure they are plugged in firmly.",
-    "Clean any debris from the charging port, then plug in firmly.",
-    "Charge for 30 minutes.",
-    "If it still shows nothing, force restart and charge for 30 more minutes.",
-    "Still nothing: it might need service."
-   ],
-   "slot": "thu",
-   "format": "card",
-   "score": 7,
-   "why_az": "Telefon açılmayanda insanlar təşvişə düşür. Sadə addımlar kömək edir, alınmasa port və ya batareya təmirinə gəlirlər.",
-   "needs_az": "",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "Apple Support",
-     "url": "https://support.apple.com/108805"
-    }
-   ]
-  },
-  {
    "id": "swollen-battery-signs",
    "title_en": "Signs of a swollen battery",
-   "title_az": "Şişmiş batareyanın əlamətləri",
+   "title_az": "Təmir: Şişmiş batareya",
    "hook": "Screen lifting off your phone?",
    "points": [
-    "The device can feel squishy, or the case and screen fit worse than before.",
-    "Buttons can feel stiff, and the display or trackpad can sit out of line.",
+    "A swollen battery can push other parts out of place, so the case or screen fits worse.",
+    "The device can feel squishy, with more give than usual.",
     "Do not charge a device you think has a swollen battery.",
-    "Never poke or puncture it: that can start a fire.",
-    "Power it down and bring it to a repair professional."
+    "Never poke or puncture the battery, and do not keep using the device.",
+    "Bring it to a repair professional."
    ],
    "slot": "thu",
-   "format": "card",
+   "format": "real-video",
    "score": 9,
-   "why_az": "Təhlükəsizlik mövzusu, insanlar bunu görsə də bilmir. Batareya dəyişməsinə aparır.",
-   "needs_az": "Şişmiş batareyanın real şəkli.",
+   "why_az": "Təhlükəsizlik mövzusu, insanlar şişmiş batareyanı görsə də bilmir. Batareya dəyişməsinə aparır.",
+   "needs_az": "Texnik: şişmiş batareyalı telefonun arxadan və yandan şəkli/klipi (təhlükəsiz, əlcəklə), sonra yeni batareyanın qoyulması.",
    "added": "2026-12-20",
    "used": "",
    "sources": [
@@ -165,27 +137,131 @@
    ]
   },
   {
-   "id": "accessory-not-supported",
-   "title_en": "'Accessory not supported' alert",
-   "title_az": "'Aksesuar dəstəklənmir' xəbərdarlığı",
-   "hook": "Charger says 'not supported'?",
+   "id": "ps5-hdmi-repair",
+   "title_en": "PS5 shows no picture",
+   "title_az": "Təmir: PS5 HDMI portu",
+   "hook": "PS5 on, but the TV says no signal?",
    "points": [
-    "Plug the phone directly into the charger, without extra adapters.",
-    "Clean the charging port and restart the phone.",
-    "Try a different cable or charger, and update to the latest iOS.",
-    "If it still will not charge, contact a repair shop."
+    "Make sure the HDMI cable is firm at both ends, and try another cable and another TV port.",
+    "Plug the PS5 straight into the screen, with no soundbar in between.",
+    "Turn off the TV and PS5, unplug both, and wait 20 minutes.",
+    "iFixit says the HDMI port can be broken or dirty. If no cable, port or TV helps, have the console checked."
    ],
-   "slot": "thu",
-   "format": "card",
-   "score": 6,
-   "why_az": "Tez-tez rast gəlinən xəta; port təmizliyi və təmirinə yönəldir.",
-   "needs_az": "",
+   "slot": "sat",
+   "format": "real-video",
+   "score": 8,
+   "why_az": "Bayramda konsol açılıb ekran görünməyəndə insanlar təşvişə düşür. PS5 HDMI təmirinə aparır.",
+   "needs_az": "Texnik: PS5-in HDMI portunun yaxın planı və dəyişdirilməsi, 15-20 san klip.",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "PlayStation Support",
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-picture-sound-issues/"
+    },
+    {
+     "name": "iFixit",
+     "url": "https://www.ifixit.com/Wiki/PlayStation_5_Black_Screen"
+    }
+   ]
+  },
+  {
+   "id": "switch-stick-drift",
+   "title_en": "Switch stick drifting? Try this first",
+   "title_az": "Təmir: Switch çubuğu",
+   "hook": "Character walks on its own?",
+   "points": [
+    "Take off any skins or covers from the controller, then calibrate the sticks.",
+    "Install the latest controller firmware and console update.",
+    "If the stick still misbehaves, Nintendo says the controller needs to be repaired."
+   ],
+   "slot": "sat",
+   "format": "real-video",
+   "score": 7,
+   "why_az": "Hədiyyə Switch-lər və yeni oyunlar. Joy-Con təmirinə aparır.",
+   "needs_az": "Texnik: Joy-Con-u stolda çəkən klip (ekranda personaj özbaşına gedir), sonra çubuğun dəyişməsi.",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Nintendo Support",
+     "url": "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Troubleshooting/Joy-Con-Control-Sticks-Are-Not-Responding-or-Respond-Incorrectly-responsiveness-syndrome-or-so-called-drifting--1908347.html"
+    }
+   ]
+  },
+  {
+   "id": "macbook-liquid-alert",
+   "title_en": "Liquid alert on your MacBook",
+   "title_az": "Təmir: MacBook-da maye xəbərdarlığı",
+   "hook": "MacBook says liquid detected?",
+   "points": [
+    "Apple says to shut the Mac down at once and disconnect all power.",
+    "Wait at least a day, then check that the USB-C port looks dry.",
+    "Do not charge while the port is wet; the pins can corrode.",
+    "Do not use heat or compressed air, cotton swabs, paper towels or a bag of rice."
+   ],
+   "slot": "sat",
+   "format": "real-video",
+   "score": 8,
+   "why_az": "MacBook-da maye xəbərdarlığı çıxanda nə etməməli olduğunu öyrədir. MacBook təmirinə aparır.",
+   "needs_az": "Texnik: maye dəyib korroziya olmuş MacBook lövhəsinin təmizlənməsi, yaxın plan klip.",
    "added": "2026-12-20",
    "used": "",
    "sources": [
     {
      "name": "Apple Support",
-     "url": "https://support.apple.com/108805"
+     "url": "https://support.apple.com/120854"
+    }
+   ]
+  },
+  {
+   "id": "laptop-screen-flicker",
+   "title_en": "Windows laptop screen flickering",
+   "title_az": "Noutbuk ekranı titrəyir",
+   "hook": "Laptop screen flickers or has lines?",
+   "points": [
+    "First update the display driver and install pending system updates.",
+    "On an external monitor, a wrong refresh rate can look like flicker.",
+    "If it flickers when you move the lid, the internal display cable may be loose or damaged.",
+    "A damaged screen or failing graphics can also cause it, and a technician can tell which."
+   ],
+   "slot": "sat",
+   "format": "video",
+   "score": 7,
+   "why_az": "Noutbuk ekranı titrəyəndə çoxları proqram problemi sanır. Noutbuk ekranı təmirinə aparır.",
+   "needs_az": "",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "HP",
+     "url": "https://www.hp.com/us-en/tech-takes/laptops/troubleshooting/how-to-stop-laptop-screen-flickering.html"
+    }
+   ]
+  },
+  {
+   "id": "xbox-overheating",
+   "title_en": "Console shuts off while gaming",
+   "title_az": "Konsol oyun zamanı sönür",
+   "hook": "Xbox shuts off in the middle of a game?",
+   "points": [
+    "Hot air leaves through the top vent, so a blocked vent traps heat.",
+    "iFixit says to keep 4 to 6 inches of open space around the vents.",
+    "iFixit says dust build-up on the heatsink can trap heat.",
+    "Power off and unplug before cleaning, and take breaks in long sessions.",
+    "Still shutting off? Have a technician check the cooling."
+   ],
+   "slot": "sat",
+   "format": "video",
+   "score": 7,
+   "why_az": "Oyun ayları, konsollar qızır. Xbox və digər konsolların təmirinə aparır.",
+   "needs_az": "",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "iFixit",
+     "url": "https://www.ifixit.com/Wiki/Xbox_Series_X_Overheating"
     }
    ]
   },
@@ -195,16 +271,16 @@
    "title_az": "PS5 səs-küylüdür? Toz ola bilər",
    "hook": "PS5 sounds like a jet engine?",
    "points": [
-    "Sony says to keep at least 10 cm of open space around each side of the console.",
-    "Do not put it on a long-fibre carpet or rug, or in a tight space.",
-    "Before cleaning, always unplug the AC power cable from the back.",
-    "Use a low-powered vacuum to remove dust in and around the air vents.",
-    "A louder fan during some games and apps is normal."
+    "Sony says to keep at least 10 cm of space on each side of the console.",
+    "Do not put it on a long-fibre carpet or rug.",
+    "Before cleaning, unplug the AC power cable from the back.",
+    "Use a low-powered vacuum on the vents only; never open the console.",
+    "Sony says a louder fan during some games and apps is normal."
    ],
    "slot": "sat",
    "format": "video",
    "score": 8,
-   "why_az": "Bayramda konsollar çox işləyir. Konsol təmizliyi/təmiri xidmətinə yönəldir.",
+   "why_az": "Bayramda konsollar çox işləyir. PlayStation təmiri və təmizliyinə aparır.",
    "needs_az": "",
    "added": "2026-12-20",
    "used": "",
@@ -212,84 +288,6 @@
     {
      "name": "PlayStation Support",
      "url": "https://playstation.com/en-us/support/hardware/ps5-console-noise"
-    }
-   ]
-  },
-  {
-   "id": "ipad-wont-charge-checklist",
-   "title_en": "iPad won't charge: 5 checks",
-   "title_az": "iPad şarj olmur: 5 yoxlama",
-   "hook": "iPad won't charge? Check these 5 things",
-   "points": [
-    "Look for the lightning bolt on the battery icon or a big battery on the Lock screen.",
-    "Use the cable and adapter that came with the iPad, or try different ones.",
-    "Try a different outlet or a working computer port.",
-    "Make sure the iPad is not too hot or too cold.",
-    "Force restart, then check Apple's 'Get suggestions' tool if it still will not charge."
-   ],
-   "slot": "sat",
-   "format": "card",
-   "score": 7,
-   "why_az": "Bayram hədiyyəsi iPad-lər və uşaq iPad-ləri çoxdur. Planşet şarj portu/batareya təmirinə yönəldir.",
-   "needs_az": "",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "Apple Support",
-     "url": "https://support.apple.com/102612"
-    }
-   ]
-  },
-  {
-   "id": "apple-watch-wont-charge",
-   "title_en": "Apple Watch won't charge",
-   "title_az": "Apple Watch şarj olmur",
-   "hook": "Watch stuck on a dead screen?",
-   "points": [
-    "Use the magnetic charging cable that came with the watch.",
-    "Line up the magnets, and clean the back of the watch and the charger.",
-    "If the battery is fully drained, the lightning bolt can take up to 30 minutes to appear.",
-    "Force restart: hold the side button and Digital Crown for at least 10 seconds.",
-    "Still dead after that? It may need service."
-   ],
-   "slot": "sat",
-   "format": "real-video",
-   "score": 7,
-   "why_az": "Hədiyyə saatları yenicə alınır. Smart saat xidmətini tanıdır.",
-   "needs_az": "Texnik: şarj kabelində saat və şarj ediləndə bir qısa klip (10 san).",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "Apple Support",
-     "url": "https://support.apple.com/108927"
-    }
-   ]
-  },
-  {
-   "id": "switch-stick-drift",
-   "title_en": "Switch stick drifting? Try this first",
-   "title_az": "Switch çubuğu özbaşına hərəkət edir",
-   "hook": "Character walks on its own?",
-   "points": [
-    "Calibrate the sticks in the console settings.",
-    "Take off any skins or cases from the affected controller, then calibrate again.",
-    "Install the latest console update and controller firmware.",
-    "In some games, turn off tilt controls, which can fake a drift.",
-    "If it keeps happening, the controller needs a repair."
-   ],
-   "slot": "sat",
-   "format": "real-video",
-   "score": 7,
-   "why_az": "Yeni il oyunları və hədiyyə Switch-ləri. Konsol/idarəetmə pultu təmirinə yönəldir.",
-   "needs_az": "Texnik: Joy-Con çubuğunu stolda çəkən bir qısa klip (hərəkət edən personaj ekranda).",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "Nintendo Support",
-     "url": "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Troubleshooting/Joy-Con-Control-Sticks-Are-Not-Responding-or-Respond-Incorrectly-responsiveness-syndrome-or-so-called-drifting--1908347.html"
     }
    ]
   }

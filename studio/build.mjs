@@ -17,7 +17,8 @@ class Bad extends Error { constructor(l) { super(l.join("\n")); this.list = l; }
 
 // ---------- 1. ssenarinin yoxlanması ----------
 const BAN = [/same[- ]day/i, /while you (wait|shop)/i, /\bminutes?\b/i, /\bin an hour\b/i, /\b(fast|quick)(er|est|ly)?\s+(repair|fix|service|turnaround)/i, /\d+\s*%\s*off/i, /\$\s*\d|\d+\s*(dollars|bucks)/i, /\bfree\b/i, /\bguarantee/i, /\bwarranty\b/i, /\boriginal apple\b|\bgenuine apple\b/i];
-const COUNT = { photo: (c) => (c.title || []).length, compare: () => 2, lineup: (c) => c.items?.length, layers: () => 4, rating: (c) => c.points?.length, steps: (c) => c.steps?.length, choose: (c) => c.items?.length };
+const COUNT = { photo: (c) => (c.title || []).length, compare: () => 2, lineup: (c) => c.items?.length, layers: () => 4, rating: (c) => c.points?.length, steps: (c) => c.steps?.length, choose: (c) => c.items?.length, swap: () => 3 };
+const PARTS = ["battery", "port", "backglass", "lens", "screen", "laptop", "hdmi", "stick"], CRACKS = ["backglass", "lens", "screen", "laptop"];
 function validate(S) {
   const e = [], photos = JSON.parse(fs.readFileSync(path.join(DIR, "photos.json"))), need = (c, i, k, n, m) => { if (!Array.isArray(c[k]) || c[k].length < n || c[k].length > m) e.push(`scene ${i + 1} (${c.type}): "${k}" needs ${n}-${m} items`); };
   if (!/^\d{4}-\d{2}-\d{2}_[a-z0-9-]+$/.test(slug)) e.push("file name must be YYYY-MM-DD_slug.json");
@@ -25,7 +26,7 @@ function validate(S) {
   if (!S.stores?.length) e.push("stores: missing");
   S.scenes.forEach((c, i) => {
     const L = (s) => `scene ${i + 1} (${c.type}): ${s}`;
-    if (!["hook", "photo", "compare", "lineup", "layers", "rating", "steps", "choose", "question", "end"].includes(c.type)) return e.push(L("unknown type"));
+    if (!["hook", "photo", "compare", "lineup", "layers", "rating", "steps", "choose", "question", "swap", "end"].includes(c.type)) return e.push(L("unknown type"));
     if (!c.say?.length) e.push(L("say is missing"));
     (c.say || []).forEach((x) => { const s = x.text ?? x; if (typeof s !== "string") e.push(L("say must be text")); else if (s.length > 64) e.push(L(`subtitle over 64 characters: "${s}"`)); });
     if (c.type === "compare") { need(c, i, "photos", 2, 2); if ((c.photos || []).join() !== "ps5-dust,ps5-clean" && !c.same_device) e.push(L('before/after photos must show the SAME device (set "same_device": true only if you checked)')); }
@@ -34,6 +35,8 @@ function validate(S) {
     if (c.type === "rating") { need(c, i, "points", 2, 4); if ((c.meters || []).length > 4) e.push(L("meters: max 4")); }
     if (c.type === "steps") need(c, i, "steps", 2, c.photo ? 4 : 5);
     if (c.type === "choose") need(c, i, "items", 2, 3);
+    if (c.type === "swap") { need(c, i, "labels", 3, 3); if (!c.title) e.push(L("title is missing")); if (!PARTS.includes(c.part)) e.push(L(`part must be one of ${PARTS}`)); }
+    if (["hook", "rating"].includes(c.type) && c.part && !PARTS.includes(c.part)) e.push(L(`part must be one of ${PARTS}`));
     if (c.type === "photo") need(c, i, "title", 1, 2);
     if (c.type === "end") need(c, i, "headline", 1, 2);
     if (c.type === "question" && !c.text) e.push(L("text is missing"));
@@ -86,8 +89,8 @@ function sfx(S, D, out) {
   const whoosh = (t) => { let l = 0; put(t - 0.27, 0.5, 0.9, (_, w) => { l += (0.02 + 0.25 * Math.sin(Math.PI * w) ** 2) * (N() - l); return l * Math.sin(Math.PI * w) ** 2; }); };
   const tick = (t, f = 1600) => put(t + 0.08, 0.07, 0.2, (x) => Math.sin(6.283 * f * x) * Math.exp(-x * 70)), pop = (t) => { let p = 0; put(t, 0.12, 0.26, (x) => { p += (6.283 * (300 + 4100 * x)) / SR; return Math.sin(p) * Math.exp(-x * 28); }); };
   const crack = (t) => { const k = Array.from({ length: 14 }, () => Math.abs(N()) * 0.36); put(t, 0.45, 0.3, (x) => N() * (Math.exp(-x * 45) + k.reduce((a, q) => a + (x > q ? 0.5 * Math.exp(-(x - q) * 600) : 0), 0))); };
-  S.scenes.forEach((c, i) => { if (i) whoosh(c.t0); if ((c.type === "hook" && (c.fx || "crack") === "crack")) crack(c.t0 + 0.75); if (c.type === "rating" && c.fx === "crack") crack(c.fxAt != null ? c.cue[c.fxAt] : c.t0 + 1);
-    c.cue.forEach((t, j) => (c.type === "rating" ? tick(t, c.points[j][0] ? 1600 : 620) : c.type === "steps" ? tick(t) : ["lineup", "choose"].includes(c.type) ? pop(t) : 0)); });
+  S.scenes.forEach((c, i) => { if (i) whoosh(c.t0); if (c.type === "hook" && (c.part ? CRACKS.includes(c.part) : (c.fx || "crack") === "crack")) crack(c.t0 + 0.75); if (c.type === "rating" && c.fx === "crack") crack(c.fxAt != null ? c.cue[c.fxAt] : c.t0 + 1);
+    c.cue.forEach((t, j) => (c.type === "rating" ? tick(t, c.points[j][0] ? 1600 : 620) : c.type === "steps" ? tick(t) : c.type === "swap" ? (j === 1 ? tick(t, 620) : j === 2 ? pop(Math.max(t, c.cue[1] + 0.8) + 0.9) : 0) : ["lineup", "choose"].includes(c.type) ? pop(t) : 0)); });
   const b = Buffer.alloc(44 + o.length * 2); b.write("RIFF", 0); b.writeUInt32LE(36 + o.length * 2, 4); b.write("WAVEfmt ", 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(1, 22); b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 2, 28); b.writeUInt16LE(2, 32); b.writeUInt16LE(16, 34); b.write("data", 36); b.writeUInt32LE(o.length * 2, 40);
   o.forEach((v, i) => b.writeInt16LE(Math.round(Math.max(-1, Math.min(1, v)) * 32000), 44 + i * 2)); fs.writeFileSync(out, b);
 }

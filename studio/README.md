@@ -22,16 +22,22 @@ If a word is pronounced differently: `{"text": "Incell LCD", "speak": "In-cell L
 
 | type | fields | shows |
 |---|---|---|
-| `hook` | `device` phone/tablet/laptop/watch, `fx` crack/battery/heat/none | a device with the problem |
+| `hook` | `part` (same names as `swap`), or `device` phone/tablet/laptop/watch with `fx` crack/battery/heat/none | a device with the problem |
+| `swap` | `part`, `title`, `labels` [old, out, new] | **the repair itself**: the old part lifts out, the new one goes in, the device works again |
 | `photo` | `photo`, `title` (1-2 lines, 2nd is orange), `zoom` in/out | real repair photo, big title |
 | `compare` | `photos` [before, after], `labels` | wipe from before to after, SAME device only (`ps5-dust`, `ps5-clean`) |
 | `lineup` | `items` 2-3 of `{name,color,border,look}` | devices side by side |
 | `layers` | `title`, `color`, `base` orange/glass/light/battery, `labels` (3, front to back, `\|` breaks a line), `tag` | exploded screen |
-| `rating` | `title`, `color`, `photo` or `device`, `meters` `[["Cost",1]]` 0-3 (max 4, optional), `points` 2-4 of `[1 good / 0 bad, text]`, `fx`, `fxAt` | pros, cons, signs |
+| `rating` | `title`, `color`, `photo`, `part` or `device`, `meters` `[["Cost",1]]` 0-3 (max 4, optional), `points` 2-4 of `[1 good / 0 bad, text]`, `fx`, `fxAt` | pros, cons, signs |
 | `steps` | `title`, `steps` (2-5, max 4 with `photo`), `photo` | numbered list |
 | `choose` | `items` 2-3 of `{ask,name,color,photo}` | "if this, then that" cards |
 | `question` | `text`, `options` (0-3) | question bubble |
 | `end` | `headline` (2 lines) | logo, store, address, phone (filled in automatically) |
+
+`part` for `swap`, `hook` and `rating`: `battery`, `port` (phone charging port), `backglass`, `lens` (phone camera
+lens), `screen` (phone), `laptop` (laptop or MacBook screen), `hdmi` (game console HDMI port),
+`stick` (handheld console joystick). Give `swap` 3-4 `say` lines: the worn part, taking it out, the
+new one going in, the result, with `"at": [0, 1, 2]`. At least 5 seconds. One `swap` per video.
 
 Colors: teal, orange, blue, red, green. Photos: the keys of `studio/photos.json`.
 `at` (lineup, rating, steps, choose, layers, photo): which `say` line (from 0) makes each item
@@ -40,6 +46,9 @@ appear, e.g. `[1,2,3]`. Use it so that an item shows up exactly when the voice s
 ## What makes it good
 - 25-55 seconds: 350-850 spoken characters, 6-10 scenes. Never two scenes of the same type in a row.
 - First line = the customer's problem, under 45 characters. No greeting, no logo intro.
+- `swap` (animated repair) is for ONE video a month at most. Real repair footage comes first (AGENT.md 0b).
+- Animated repair video order that works: `hook` with the `part` → signs (`rating`) → what to try at home
+  (`steps`) → `swap` → real photo → `end`. See `examples/charging-port.json`, `console-hdmi.json`.
 - One idea per video. Teach something a person can use, then invite them in.
 - Short spoken English, 4-9 words per line, at most 64 characters. Lines of one sentence flow on.
 - On-screen text does not repeat the subtitle word for word: it is the 2-5 word summary.

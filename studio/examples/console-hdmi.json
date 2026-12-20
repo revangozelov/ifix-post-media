@@ -1,0 +1,14 @@
+{
+ "stores": ["swansea", "nkt", "warwick", "dartmouth"],
+ "scenes": [
+  {"type": "hook", "part": "hdmi", "say": ["Console is on, but the TV says no signal?"]},
+  {"type": "steps", "title": "Check these first", "steps": ["Try another HDMI cable", "Try another TV input", "Try another TV"],
+   "say": ["Try another HDMI cable first,", "then another input on the TV,", "and another TV if you have one."], "at": [0, 1, 2]},
+  {"type": "rating", "title": "Still no picture?", "color": "red", "photo": "ps5-board", "points": [[0, "Cable wiggles in the port"], [0, "Picture flickers or drops"], [0, "Bent pins inside"]],
+   "say": ["Still nothing? Look at the port.", "The cable wiggles,", "the picture flickers,", "or you can see bent pins inside."], "at": [1, 2, 3]},
+  {"type": "swap", "part": "hdmi", "title": "HDMI port repair", "labels": ["Damaged port", "Old port out", "New port in"],
+   "say": ["That points to a damaged HDMI port.", "We remove the broken port,", "and solder a new one in its place.", "Cable in, and the picture is back."], "at": [0, 1, 2]},
+  {"type": "photo", "photo": "ps5-chip", "title": ["Don't toss it.", "Fix it."], "say": ["So don't give up on your console yet."]},
+  {"type": "end", "headline": ["No signal?", "Bring it in."], "say": ["Come see us at iFixandRepair, inside Walmart!"]}
+ ]
+}

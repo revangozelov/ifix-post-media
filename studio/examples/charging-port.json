@@ -1,0 +1,15 @@
+{
+ "stores": ["swansea", "nkt", "warwick", "dartmouth"],
+ "scenes": [
+  {"type": "hook", "part": "port", "say": ["Phone only charges at an angle?"]},
+  {"type": "rating", "title": "Signs of a bad port", "color": "orange", "part": "port", "points": [[0, "Cable feels loose"], [0, "Charging cuts in and out"], [0, "Every cable does the same"]],
+   "say": ["That's often the charging port.", "The cable feels loose,", "charging cuts in and out,", "and every cable does the same."], "at": [1, 2, 3]},
+  {"type": "steps", "title": "Try this first", "steps": ["Try another cable", "Try another charger", "Look for lint in the port"],
+   "say": ["Before anything else, try another cable", "and another charger.", "Then look for lint inside the port."], "at": [0, 1, 2]},
+  {"type": "question", "text": "Found lint? Let us clean it.", "say": ["Sometimes a careful cleaning is all it needs.", "Please don't dig in there with metal."]},
+  {"type": "swap", "part": "port", "title": "If the port is worn", "labels": ["Worn port", "Old port out", "New port in"],
+   "say": ["But if the port is worn out,", "we take the old one out", "and put a new one in.", "Plug in, and it charges again."], "at": [0, 1, 2]},
+  {"type": "photo", "photo": "iphone-screwdriver", "title": ["Small part.", "Big difference."], "say": ["It's a small part that makes a big difference."]},
+  {"type": "end", "headline": ["Won't charge?", "We'll check it."], "say": ["Come see us at iFixandRepair, inside Walmart!"]}
+ ]
+}

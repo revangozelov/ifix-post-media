@@ -1,0 +1,14 @@
+{
+ "stores": ["swansea", "nkt", "warwick", "dartmouth"],
+ "scenes": [
+  {"type": "hook", "part": "backglass", "say": ["Cracked the back of your phone?"]},
+  {"type": "rating", "title": "Why not wait", "color": "red", "photo": "iphone-red-back", "points": [[0, "Sharp glass on your fingers"], [0, "Cracks can spread"], [0, "Water and dust get in"]],
+   "say": ["The screen still works, so it feels fine.", "But the edges are sharp,", "the cracks can spread,", "and water and dust can get inside."], "at": [1, 2, 3]},
+  {"type": "swap", "part": "backglass", "title": "Back glass repair", "labels": ["Cracked glass", "Old glass off", "New glass on"],
+   "say": ["Here's how the repair goes.", "The broken glass comes off,", "and a new back goes on.", "Smooth and solid again."], "at": [0, 1, 2]},
+  {"type": "steps", "title": "Until you come in", "steps": ["Cover it with clear tape", "Keep it in a case", "Keep it dry"],
+   "say": ["Until then, cover it with clear tape,", "keep it in a case,", "and keep it away from water."], "at": [0, 1, 2]},
+  {"type": "photo", "photo": "iphone-open", "title": ["New glass.", "Same phone."], "say": ["You don't need a new phone for a cracked back."]},
+  {"type": "end", "headline": ["Cracked back?", "We fix that."], "say": ["Come see us at iFixandRepair, inside Walmart!"]}
+ ]
+}

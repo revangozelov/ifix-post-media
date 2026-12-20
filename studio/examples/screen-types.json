@@ -1,0 +1,12 @@
+{
+ "stores": ["swansea"],
+ "scenes": [
+  {"type": "hook", "device": "tablet", "fx": "crack", "say": ["Cracked your screen?"]},
+  {"type": "lineup", "items": [{"name": "Soft OLED", "color": "teal"}, {"name": "Hard OLED", "color": "orange", "border": "medium"}, {"name": "Incell LCD", "color": "blue", "border": "thick", "look": "faded"}], "say": ["There are three kinds of replacement screens."]},
+  {"type": "layers", "title": "Soft OLED", "color": "teal", "base": "orange", "labels": ["Glass", "OLED layer", "Flexible|plastic|base"], "tag": "Closest to the original", "say": ["First, Soft OLED.", "It's built on flexible plastic,", "so it's the closest to the original."], "at": [0, 0, 1, 2]},
+  {"type": "rating", "title": "Incell LCD", "color": "blue", "device": "phone", "border": "thick", "look": "faded", "fx": "battery", "fxAt": 2, "meters": [["Cost", 1], ["Color", 1], ["Strength", 2], ["Slim borders", 1]], "points": [[1, "Costs the least"], [1, "Fine for everyday use"], [0, "Battery drains faster"]], "say": ["Incell costs the least,", "and it's fine for everyday use,", "but the battery drains faster."], "at": [0, 1, 2]},
+  {"type": "hook", "device": "laptop", "fx": "heat", "say": ["Laptops can overheat, too."]},
+  {"type": "question", "text": "Which screen am I getting?", "options": ["Soft OLED", "Hard OLED", "Incell LCD"], "say": ["Before any repair, ask which screen you're getting."]},
+  {"type": "end", "headline": ["Cracked screen?", "Ask us first."], "say": ["Or just ask us, at iFixandRepair, inside Walmart!"]}
+ ]
+}

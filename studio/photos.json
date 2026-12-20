@@ -1,0 +1,17 @@
+{
+ "iphone-open":        {"topic": "iPhone opened on the bench, battery and board visible", "use": ["screen", "battery", "general phone repair"], "focus": 0.1},
+ "iphone-screwdriver": {"topic": "hands with a precision screwdriver in an open iPhone", "use": ["screen", "general phone repair", "real repairs"], "focus": 0.35},
+ "iphone-connect":     {"topic": "connecting a new iPhone screen", "use": ["screen"], "focus": 0.1},
+ "iphone-newscreen":   {"topic": "back of a new iPhone display being prepared", "use": ["screen"], "focus": 0.7},
+ "iphone-red-back":    {"topic": "red iPhone 11 in hands, back side", "use": ["trade-in", "case", "general phone", "back glass"], "focus": 0.6},
+ "iphone-battery":     {"topic": "open red iPhone, battery visible", "use": ["battery"], "focus": 0.8},
+ "iphone-battery-tool":{"topic": "open iPhone 11 next to its removed screen", "use": ["battery", "screen", "parts"], "focus": 0.6},
+ "screen-removed":     {"topic": "removed iPhone screen assembly with flex cables", "use": ["screen", "parts"], "focus": 0.8},
+ "ps5-board":          {"topic": "open PS5, green motherboard", "use": ["console", "hdmi", "gaming"], "focus": 0.2},
+ "ps5-chip":           {"topic": "open PS5, chip and cooler side", "use": ["console", "thermal compound", "gaming"], "focus": 0.3},
+ "ps5-dust":           {"topic": "open PS5 with heavy dust around the fan", "use": ["console cleaning", "before"], "focus": 0.75},
+ "ps5-clean":          {"topic": "same PS5 after cleaning, fan back in", "use": ["console cleaning", "after"], "focus": 0.8},
+ "ps5-brush":          {"topic": "brushing dust out of a PS5", "use": ["console cleaning", "gaming"], "focus": 0.7},
+ "store-swansea":      {"topic": "Swansea store front with the sign", "use": ["store", "holiday", "welcome"], "focus": 0.0, "only": ["swansea"]},
+ "accessories-wall":   {"topic": "accessory wall: cases, tempered glass, chargers", "use": ["protection", "accessories", "gift"], "focus": 0.62}
+}

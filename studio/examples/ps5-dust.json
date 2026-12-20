@@ -1,0 +1,13 @@
+{
+ "stores": ["swansea", "nkt", "warwick", "dartmouth"],
+ "scenes": [
+  {"type": "photo", "photo": "ps5-dust", "title": ["PS5 running", "hot or loud?"], "say": ["PS5 running hot, or sounding like a jet?"]},
+  {"type": "compare", "photos": ["ps5-dust", "ps5-clean"], "labels": ["Before", "After"], "say": ["The usual cause is dust.", "Here's the same console, before and after."]},
+  {"type": "rating", "title": "Warning signs", "color": "orange", "photo": "ps5-board", "points": [[0, "The fan gets louder"], [0, "It shuts off by itself"], [0, "Hot air, weak airflow"]],
+   "meters": [["Noise", 3], ["Heat", 3], ["Airflow", 1]], "say": ["Watch for these signs.", "The fan keeps getting louder,", "the console shuts off by itself,", "or the air coming out feels weak."], "at": [1, 2, 3]},
+  {"type": "steps", "title": "How we clean it", "photo": "ps5-brush", "steps": ["Open the console", "Clear the fan and heatsink", "Put on new thermal compound", "Test it before you take it home"],
+   "say": ["So what do we do?", "We open it up,", "clear the dust from the fan and heatsink,", "replace the old thermal compound,", "and test it before you take it home."], "at": [1, 2, 3, 4]},
+  {"type": "question", "text": "When was yours last cleaned?", "say": ["Can't remember the last time yours was cleaned?"]},
+  {"type": "end", "headline": ["Console too loud?", "Bring it in."], "say": ["Bring it to iFixandRepair, inside Walmart!"]}
+ ]
+}

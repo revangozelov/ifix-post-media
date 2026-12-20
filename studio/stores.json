@@ -1,0 +1,34 @@
+{
+ "stores": [
+  {
+   "key": "swansea",
+   "walmart": "Inside Walmart Swansea",
+   "address": "54 Cousineau Dr, Swansea, MA 02777",
+   "phone": "(774) 529-1111"
+  },
+  {
+   "key": "nkt",
+   "walmart": "Inside Walmart North Kingstown",
+   "address": "1031 Ten Rod Rd, North Kingstown, RI 02852",
+   "phone": "(401) 644-4426"
+  },
+  {
+   "key": "warwick",
+   "walmart": "Inside Walmart Warwick",
+   "address": "650 Bald Hill Rd, Warwick, RI 02886",
+   "phone": "(401) 666-0030"
+  },
+  {
+   "key": "dartmouth",
+   "walmart": "Inside Walmart North Dartmouth",
+   "address": "506 State Rd, North Dartmouth, MA 02747",
+   "phone": "(508) 999-5900"
+  },
+  {
+   "key": "fallriver",
+   "walmart": "Inside Walmart Fall River",
+   "address": "638 Quequechan St, Fall River, MA 02721",
+   "phone": "(401) 699-2446"
+  }
+ ]
+}

@@ -101,7 +101,7 @@ async function main() {
   if (force === "say") { T = perLine(lines, vo, say); voice = "test"; }
   else if (process.env.ELEVENLABS_API_KEY) { try { T = await eleven(lines, vo); voice = "Jack John (ElevenLabs)"; } catch (e) { console.log(e.message); T = perLine(lines, vo, backup); voice = "backup voice, because: " + e.message; } }
   else { T = perLine(lines, vo, backup); voice = "backup voice (ELEVENLABS_API_KEY is not set)"; }
-  const ear = spawnSync("python3", [path.join(DIR, "listen.py"), vo], { encoding: "utf8" }), heard = ear.status ? "not checked" : ear.stdout.trim();
+  const ear = spawnSync("python3", [path.join(DIR, "listen.py"), vo], { encoding: "utf8" }), heard = ear.status ? "not checked: " + (ear.stderr || "").trim().split("\n").at(-1).slice(0, 200) : ear.stdout.trim();
   const voiceEnd = T.at(-1).end, D = voiceEnd + 2.4; if (D > 75) throw new Bad([`video would be ${D.toFixed(0)} s, shorten the script`]);
   S.scenes.forEach((c, i) => { c.lines = lines.map((l, k) => ({ ...l, t: T[k].start })).filter((l) => l.si === i); c.t0 = i ? c.lines[0].t - 0.12 : 0; });
   S.scenes.forEach((c, i) => {

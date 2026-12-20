@@ -1,0 +1,14 @@
+{
+ "slug": "2026-12-19_studio-test",
+ "spec_sha": "6eb153fb74e6eaca",
+ "ok": true,
+ "duration": 38.6,
+ "voice": "Jack John (ElevenLabs)",
+ "media": {
+  "swansea": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-19_studio-test-swansea.mp4",
+  "nkt": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-19_studio-test-nkt.mp4",
+  "warwick": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-19_studio-test-warwick.mp4",
+  "dartmouth": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-19_studio-test-dartmouth.mp4"
+ },
+ "sheet": "studio/reports/2026-12-19_studio-test-sheet.jpg"
+}

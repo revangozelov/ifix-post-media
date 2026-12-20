@@ -1,0 +1,297 @@
+{
+ "updated": "2026-12-20T05:30:00-05:00",
+ "lessons_az": [
+  "Instagram-da reels (ortalama bal 1,66; 32 paylaşım) şəkildən (0,08; 25 paylaşım) xeyli güclüdür.",
+  "Eyni mətn 7 səhifəyə gedəndə nəticə sıfırdır: 7 kopyası olan 6 paylaşımın hamısı 0 bəyənmə, 0 şərh.",
+  "'İstifadə olunmuş cihazı alırıq' reelsi ən yaxşı reaksiya aldı (30 bəyənmə), amma bu cəmi 2 paylaşımdır, yəni fərziyyədir.",
+  "Cümə günləri paylaşımlar ən yaxşıdır (33 paylaşım, 1,67), çərşənbə və bazar günlərində paylaşım azdır, nəticə hələ etibarsızdır."
+ ],
+ "experiment_az": "Növbəti reelsdə hər mağaza üçün fərqli ilk cümlə və bir yerli detal yazırıq. Müqayisə: son həftələrin 7 kopyalı paylaşımları 0 bəyənmə almışdı; indi hər mağazada ən azı 1 bəyənmə olarsa, işləyir.",
+ "experiment_en": "Next week, for each reel give every store its own first caption line (the customer's problem in different words) plus one local detail (store town or Walmart location). Compare likes per store with the same-caption posts that scored 0 across 7 pages. Report the result in the next scout run.",
+ "ideas": [
+  {
+   "id": "cold-battery-shutdown",
+   "title_en": "Why phones die in the cold",
+   "title_az": "Telefon soyuqda niyə sönür",
+   "hook": "Phone at 30%, then suddenly off?",
+   "points": [
+    "Apple says iPhone is made to be used where the air is 0 to 35 °C (32 to 95 °F).",
+    "In cold air the battery life can drop for a while and the phone may shut off.",
+    "In the cold it might not charge, or could stop charging.",
+    "When the phone gets back to a warm place, battery life comes back.",
+    "Shutting off even in mild weather? Ask us to check it."
+   ],
+   "slot": "tue",
+   "format": "video",
+   "score": 8,
+   "why_az": "Qış gəlir, insanlar telefonun soyuqda sönməsindən şikayətlənir. Batareya yoxlaması xidmətinə gətirir.",
+   "needs_az": "",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/118431"
+    }
+   ]
+  },
+  {
+   "id": "battery-health-80",
+   "title_en": "What does 80% battery health mean?",
+   "title_az": "Batareya sağlamlığı 80% nə deməkdir",
+   "hook": "Is your battery health under 80%?",
+   "points": [
+    "Open Settings, tap Battery, then Battery Health to see maximum capacity.",
+    "Maximum capacity compares your battery with how it was when new.",
+    "Apple rates iPhone 14 and earlier batteries to keep 80% of capacity at 500 full charge cycles; iPhone 15 models, 1,000 cycles.",
+    "An old battery can make the phone slow down to avoid unexpected shutdowns.",
+    "If Battery Health says it is significantly degraded, a battery replacement restores performance."
+   ],
+   "slot": "tue",
+   "format": "video",
+   "score": 8,
+   "why_az": "Hər kəs faizi görür, mənasını bilmir. Batareya dəyişmə xidmətinə aparır.",
+   "needs_az": "",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/101575"
+    }
+   ]
+  },
+  {
+   "id": "charge-stuck-at-80",
+   "title_en": "Phone stops charging at 80%",
+   "title_az": "Telefon niyə 80%-də dayanır",
+   "hook": "Charging stops at 80%? Not broken.",
+   "points": [
+    "Optimized Battery Charging may hold the charge at 80% until you need the phone.",
+    "High temperature can also limit charging.",
+    "On iPhone 15 and later a charge limit setting may be the cause, and you can change it.",
+    "If it will not charge at all, clean the port, try another cable and adapter, and restart."
+   ],
+   "slot": "tue",
+   "format": "video",
+   "score": 7,
+   "why_az": "Çoxları bunu nasazlıq sanır. Əsl nasazlığı ayırd etməyi öyrədir, port təmizliyinə yönəldir.",
+   "needs_az": "",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/108805"
+    }
+   ]
+  },
+  {
+   "id": "new-iphone-quick-start",
+   "title_en": "Moving to a new iPhone without losing anything",
+   "title_az": "Yeni iPhone-a keçid",
+   "hook": "New iPhone? Do this before you wipe",
+   "points": [
+    "Update both phones, and keep the old one on Wi-Fi with Bluetooth on.",
+    "Check that recent iCloud changes have synced before you start.",
+    "Hold the new phone near the old one and follow the prompts (Quick Start).",
+    "Keep both phones plugged in until the transfer finishes.",
+    "Need help with the old phone? We buy used devices, even broken ones."
+   ],
+   "slot": "tue",
+   "format": "video",
+   "score": 8,
+   "why_az": "Milad hədiyyələrindən sonra çox adam yeni telefon alır. Köhnə telefonun satışına yönəldir.",
+   "needs_az": "",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/102659"
+    }
+   ]
+  },
+  {
+   "id": "dead-phone-wait-30",
+   "title_en": "Dead phone: wait before you panic",
+   "title_az": "Ölü telefon: tələsməyin",
+   "hook": "Dead phone? Try this first.",
+   "points": [
+    "Check the cable and adapter for damage and make sure they are plugged in firmly.",
+    "Clean any debris from the charging port, then plug in firmly.",
+    "Charge for 30 minutes.",
+    "If it still shows nothing, force restart and charge for 30 more minutes.",
+    "Still nothing: it might need service."
+   ],
+   "slot": "thu",
+   "format": "card",
+   "score": 7,
+   "why_az": "Sadə addımlar insanı qorxudan nasazlıqdan qurtarır, sonra port və batareya təmirinə gətirir.",
+   "needs_az": "",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/108805"
+    }
+   ]
+  },
+  {
+   "id": "swollen-battery-signs",
+   "title_en": "Signs of a swollen battery",
+   "title_az": "Şişmiş batareyanın əlamətləri",
+   "hook": "Screen lifting off your phone?",
+   "points": [
+    "The device can feel squishy, or the case and screen fit worse than before.",
+    "Buttons can feel stiff, and the display or trackpad can sit out of line.",
+    "Do not charge a device you think has a swollen battery.",
+    "Never poke or puncture it: that can start a fire.",
+    "Power it down and bring it to a repair professional."
+   ],
+   "slot": "thu",
+   "format": "card",
+   "score": 9,
+   "why_az": "Təhlükəsizlik mövzusu, insanlar bunu görsə də bilmir. Batareya dəyişməsinə aparır.",
+   "needs_az": "Real şişmiş batareyanın foto (varsa) - yoxdursa studiya səhnəsi.",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "iFixit",
+     "url": "https://www.ifixit.com/Wiki/What_to_do_with_a_swollen_battery"
+    }
+   ]
+  },
+  {
+   "id": "accessory-not-supported",
+   "title_en": "'Accessory not supported' alert",
+   "title_az": "'Aksesuar dəstəklənmir' xəbərdarlığı",
+   "hook": "Charger says 'not supported'?",
+   "points": [
+    "Plug the phone directly into the charger, without extra adapters.",
+    "Clean the charging port and restart the phone.",
+    "Try a different cable or charger, and update to the latest iOS.",
+    "If it still will not charge, contact a repair shop."
+   ],
+   "slot": "thu",
+   "format": "card",
+   "score": 6,
+   "why_az": "Tez-tez rast gəlinən xəta; port təmizliyi və təmirinə yönəldir.",
+   "needs_az": "",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/108805"
+    }
+   ]
+  },
+  {
+   "id": "ps5-loud-fan-dust",
+   "title_en": "Loud PS5? Dust may be the reason",
+   "title_az": "PS5 səs-küylüdür? Toz ola bilər",
+   "hook": "PS5 sounds like a jet engine?",
+   "points": [
+    "Sony says to keep at least 10 cm of open space around each side of the console.",
+    "Do not put it on a long-fibre carpet or rug, or in a tight space.",
+    "Before cleaning, always unplug the AC power cable from the back.",
+    "Use a low-powered vacuum to remove dust in and around the air vents.",
+    "A louder fan during some games and apps is normal."
+   ],
+   "slot": "sat",
+   "format": "video",
+   "score": 8,
+   "why_az": "Yeni il oyun mövsümüdür, konsol çox işləyir. Konsol təmizliyi/təmiri xidmətinə yönəldir.",
+   "needs_az": "",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "PlayStation Support",
+     "url": "https://playstation.com/en-us/support/hardware/ps5-console-noise"
+    }
+   ]
+  },
+  {
+   "id": "ipad-wont-charge-checklist",
+   "title_en": "iPad won't charge: 5 checks",
+   "title_az": "iPad şarj olmur: 5 yoxlama",
+   "hook": "iPad won't charge? Check these 5 things",
+   "points": [
+    "Look for the lightning bolt on the battery icon or a big battery on the Lock screen.",
+    "Use the cable and adapter that came with the iPad, or try different ones.",
+    "Try a different outlet or a working computer port.",
+    "Make sure the iPad is not too hot or too cold.",
+    "Force restart, then check Apple's 'Get suggestions' tool if it still will not charge."
+   ],
+   "slot": "sat",
+   "format": "card",
+   "score": 7,
+   "why_az": "Bayram hədiyyəsi iPad-lər və uşaq iPad-ləri çoxdur. Planşet şarj portu/batareya təmirinə yönəldir.",
+   "needs_az": "",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/102612"
+    }
+   ]
+  },
+  {
+   "id": "apple-watch-wont-charge",
+   "title_en": "Apple Watch won't charge",
+   "title_az": "Apple Watch şarj olmur",
+   "hook": "Watch stuck on a dead screen?",
+   "points": [
+    "Use the magnetic charging cable that came with the watch.",
+    "Line up the magnets, and clean the back of the watch and the charger.",
+    "If the battery is fully drained, the lightning bolt can take up to 30 minutes to appear.",
+    "Force restart: hold the side button and Digital Crown for at least 10 seconds.",
+    "Still dead after that? It may need service."
+   ],
+   "slot": "sat",
+   "format": "real-video",
+   "score": 7,
+   "why_az": "Hədiyyə saatları yenicə alınır. Smart saat xidmətini tanıdır.",
+   "needs_az": "Texnik: şarj kabelində saat və şarj ediləndə bir qısa klip (10 san).",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/108927"
+    }
+   ]
+  },
+  {
+   "id": "switch-stick-drift",
+   "title_en": "Switch stick drifting? Try this first",
+   "title_az": "Switch çubuğu özbaşına hərəkət edir",
+   "hook": "Character walks on its own?",
+   "points": [
+    "Calibrate the sticks in the console settings.",
+    "Take off any skins or cases from the affected controller, then calibrate again.",
+    "Install the latest console update and controller firmware.",
+    "In some games, turn off tilt controls, which can fake a drift.",
+    "If it keeps happening, the controller needs a repair."
+   ],
+   "slot": "sat",
+   "format": "real-video",
+   "score": 7,
+   "why_az": "Yeni il oyunları və hədiyyə Switch-ləri. Konsol/idarəetmə pultu təmirinə yönəldir.",
+   "needs_az": "Texnik: Joy-Con çubuğunu stolda çəkən bir qısa klip (hərəkət edən personaj ekranda).",
+   "added": "2026-12-20",
+   "used": "",
+   "sources": [
+    {
+     "name": "Nintendo Support",
+     "url": "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Troubleshooting/Joy-Con-Control-Sticks-Are-Not-Responding-or-Respond-Incorrectly-responsiveness-syndrome-or-so-called-drifting--1908347.html"
+    }
+   ]
+  }
+ ]
+}

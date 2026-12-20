@@ -1,9 +1,11 @@
 {
  "slug": "2026-12-19_studio-test",
- "spec_sha": "6eb153fb74e6eaca",
+ "spec_sha": "937dfa48d46f544c",
  "ok": true,
- "duration": 38.6,
+ "duration": 33.7,
  "voice": "Jack John (ElevenLabs)",
+ "script": "iPhone dying before lunch? Here's how to tell if it's the battery. The percentage drops all of a sudden, the phone shuts off in the cold, or it just feels slow all day. You can check it yourself. Open Settings, tap Battery, then Battery Health, and read the Maximum Capacity. Eighty percent or higher? You're still good. Below eighty? It's time for a new battery. A new battery can give your phone more good years. Come see us at iFixandRepair, inside Walmart!",
+ "heard": "not checked",
  "media": {
   "swansea": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-19_studio-test-swansea.mp4",
   "nkt": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-19_studio-test-nkt.mp4",

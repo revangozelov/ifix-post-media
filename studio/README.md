@@ -6,6 +6,10 @@ Push a script to `studio/specs/YYYY-MM-DD_slug.json` on main. GitHub Actions ren
 - `studio/reports/<slug>.json` (`ok`, `errors`, `voice`, `duration`, `media` URLs, `spec_sha`)
 - `studio/reports/<slug>-sheet.jpg` (two frames per scene + every end card)
 
+The report also has `script` and `heard` (the finished voice turned back into text). `heard`
+must say the same thing as `script`; spelling, numbers and the brand name may differ. If it
+has EXTRA or wrong words, change `music` to another number and push again (new voice take).
+
 Nothing is posted from here. Local test on a Mac: `node studio/build.mjs studio/specs/x.json --voice say`.
 
 ## Script

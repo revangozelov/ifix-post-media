@@ -54,13 +54,21 @@ async function eleven(lines, out) {
   const key = process.env.ELEVENLABS_API_KEY, H = { "xi-api-key": key, "content-type": "application/json" }, want = process.env.ELEVENLABS_VOICE || "Jack John";
   let id = process.env.ELEVENLABS_VOICE_ID;
   if (!id) { const r = await fetch("https://api.elevenlabs.io/v2/voices?page_size=100&search=" + encodeURIComponent(want), { headers: H }); if (!r.ok) throw new Error("ElevenLabs voices " + r.status); id = (await r.json()).voices?.find((v) => v.name.startsWith(want))?.voice_id; if (!id) throw new Error(`voice "${want}" not found`); }
-  let text = ""; const at = lines.map((l) => { if (text) text += l.gap ? " ... " : " "; const a = text.length; text += l.say; return [a, text.length - 1]; });
-  const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${id}/with-timestamps?output_format=mp3_44100_128`, { method: "POST", headers: H, body: JSON.stringify({ text, model_id: process.env.ELEVENLABS_MODEL || "eleven_multilingual_v2", voice_settings: { stability: 0.45, similarity_boost: 0.8, style: 0.25, use_speaker_boost: true } }) });
-  if (!r.ok) throw new Error("ElevenLabs " + r.status + " " + (await r.text()).slice(0, 200).replaceAll(key, "***"));
-  const j = await r.json(), a = j.alignment; fs.writeFileSync(tmp + "/v.mp3", Buffer.from(j.audio_base64, "base64"));
-  if (a.characters.length !== text.length) throw new Error("ElevenLabs timing does not match the text");
-  const K = 1.05; ff("-i", tmp + "/v.mp3", "-af", `atempo=${K}`, "-ar", "44100", "-ac", "1", out);
-  return at.map(([s, e]) => ({ start: a.character_start_times_seconds[s] / K, end: a.character_end_times_seconds[e] / K }));
+  // Hər səhnə ayrıca səsləndirilir, fasilə real sükutdur: mətndəki "..." modelə artıq sözlər dedirdirdi
+  const scenes = [...new Set(lines.map((l) => l.si))].map((si) => lines.filter((l) => l.si === si).map((l) => l.say)), K = 1.05, GAP = 0.42, t = [], list = []; let now = 0;
+  for (const [i, part] of scenes.entries()) {
+    const text = part.join(" ");
+    const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${id}/with-timestamps?output_format=mp3_44100_128`, { method: "POST", headers: H, body: JSON.stringify({ text, previous_text: scenes[i - 1]?.join(" "), next_text: scenes[i + 1]?.join(" "), model_id: process.env.ELEVENLABS_MODEL || "eleven_multilingual_v2", voice_settings: { stability: 0.5, similarity_boost: 0.8, style: 0.2, use_speaker_boost: true } }) });
+    if (!r.ok) throw new Error("ElevenLabs " + r.status + " " + (await r.text()).slice(0, 200).replaceAll(key, "***"));
+    const j = await r.json(), al = j.alignment, S = al.character_start_times_seconds, E = al.character_end_times_seconds;
+    if (al.characters.length !== text.length) throw new Error("ElevenLabs timing does not match the text");
+    fs.writeFileSync(`${tmp}/e${i}.mp3`, Buffer.from(j.audio_base64, "base64"));
+    const from = Math.max(0, S[0] - 0.04), to = E.at(-1) + 0.1, pre = i ? GAP : 0.05, len = (to - from) / K + pre;
+    ff("-i", `${tmp}/e${i}.mp3`, "-af", `atrim=${from.toFixed(3)}:${to.toFixed(3)},asetpts=PTS-STARTPTS,atempo=${K},afade=t=in:d=0.02,areverse,afade=t=in:d=0.05,areverse,adelay=${Math.round(pre * 1000)}:all=1,apad`, "-t", len.toFixed(3), "-ar", "44100", "-ac", "1", `${tmp}/e${i}.wav`);
+    let pos = 0; for (const x of part) { t.push({ start: now + pre + (S[pos] - from) / K, end: now + pre + (E[pos + x.length - 1] - from) / K }); pos += x.length + 1; }
+    now += len; list.push(`file '${tmp}/e${i}.wav'`);
+  }
+  fs.writeFileSync(tmp + "/e.txt", list.join("\n")); ff("-f", "concat", "-safe", "0", "-i", tmp + "/e.txt", "-c:a", "pcm_s16le", out); return t;
 }
 function perLine(lines, out, synth) {
   const list = [], t = []; let now = 0; const dur = (f) => +execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f]).toString();
@@ -93,6 +101,7 @@ async function main() {
   if (force === "say") { T = perLine(lines, vo, say); voice = "test"; }
   else if (process.env.ELEVENLABS_API_KEY) { try { T = await eleven(lines, vo); voice = "Jack John (ElevenLabs)"; } catch (e) { console.log(e.message); T = perLine(lines, vo, backup); voice = "backup voice, because: " + e.message; } }
   else { T = perLine(lines, vo, backup); voice = "backup voice (ELEVENLABS_API_KEY is not set)"; }
+  const ear = spawnSync("python3", [path.join(DIR, "listen.py"), vo], { encoding: "utf8" }), heard = ear.status ? "not checked" : ear.stdout.trim();
   const voiceEnd = T.at(-1).end, D = voiceEnd + 2.4; if (D > 75) throw new Bad([`video would be ${D.toFixed(0)} s, shorten the script`]);
   S.scenes.forEach((c, i) => { c.lines = lines.map((l, k) => ({ ...l, t: T[k].start })).filter((l) => l.si === i); c.t0 = i ? c.lines[0].t - 0.12 : 0; });
   S.scenes.forEach((c, i) => {
@@ -127,7 +136,7 @@ async function main() {
     const ts = S.scenes.slice(0, -1).flatMap((c) => [c.t0 + (c.t1 - c.t0) * 0.5, c.t1 - 0.35]), q = await open(stores[0]); let i = 0; const shot = async (p, t) => { await p.evaluate((t) => seek(t), t); await p.screenshot({ path: `${tmp}/s${String(i++).padStart(3, "0")}.jpg`, type: "jpeg", quality: 90 }); };
     for (const t of ts) await shot(q, t); await q.close(); for (const st of stores) { const p = await open(st); await shot(p, D - 0.3); await p.close(); }
     const cols = 6; ff("-i", tmp + "/s%03d.jpg", "-vf", `scale=360:-2,tile=${cols}x${Math.ceil(i / cols)}:padding=8`, "-frames:v", "1", "-q:v", "4", path.join(DIR, "reports", slug + "-sheet.jpg"));
-    report({ ok: true, duration: +D.toFixed(1), voice, media, sheet: `studio/reports/${slug}-sheet.jpg` }); console.log("OK", slug, D.toFixed(1) + "s", voice);
+    report({ ok: true, duration: +D.toFixed(1), voice, script: lines.map((l) => l.say).join(" "), heard, media, sheet: `studio/reports/${slug}-sheet.jpg` }); console.log("OK", slug, D.toFixed(1) + "s", voice);
   } finally { await b.close(); }
 }
 fs.mkdirSync(path.join(DIR, "reports"), { recursive: true });

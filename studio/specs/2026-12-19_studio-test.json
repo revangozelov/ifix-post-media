@@ -1,14 +1,117 @@
 {
- "stores": ["swansea", "nkt", "warwick", "dartmouth"],
+ "stores": [
+  "swansea",
+  "nkt",
+  "warwick",
+  "dartmouth"
+ ],
  "scenes": [
-  {"type": "hook", "device": "phone", "fx": "battery", "say": ["iPhone dying before lunch?"]},
-  {"type": "rating", "title": "Is it the battery?", "color": "teal", "photo": "iphone-battery", "points": [[0, "Drops from 30% to zero"], [0, "Shuts off in the cold"], [0, "Feels slow all day"]],
-   "say": ["Here's how to tell if it's the battery.", "The percentage drops all of a sudden,", "the phone shuts off in the cold,", "or it just feels slow all day."], "at": [1, 2, 3]},
-  {"type": "steps", "title": "Check it yourself", "steps": ["Open Settings", "Tap Battery", "Tap Battery Health", "Read Maximum Capacity"],
-   "say": ["You can check it yourself.", "Open Settings, tap Battery,", "then Battery Health,", "and read the Maximum Capacity."], "at": [1, 1, 2, 3]},
-  {"type": "choose", "items": [{"ask": "80% or higher?", "name": "You're good", "color": "teal"}, {"ask": "Below 80%?", "name": "Time to replace", "color": "orange", "photo": "iphone-battery-tool"}],
-   "say": ["Eighty percent or higher? You're still good.", "Below eighty? It's time for a new battery."], "at": [0, 1]},
-  {"type": "photo", "photo": "iphone-open", "title": ["Keep the phone.", "Change the battery."], "say": ["A new battery can give your phone more good years."]},
-  {"type": "end", "headline": ["Battery dying?", "We'll check it."], "say": ["Come see us at iFixandRepair, inside Walmart!"]}
- ]
+  {
+   "type": "hook",
+   "device": "phone",
+   "fx": "battery",
+   "say": [
+    "iPhone dying before lunch?"
+   ]
+  },
+  {
+   "type": "rating",
+   "title": "Is it the battery?",
+   "color": "teal",
+   "photo": "iphone-battery",
+   "points": [
+    [
+     0,
+     "Drops from 30% to zero"
+    ],
+    [
+     0,
+     "Shuts off in the cold"
+    ],
+    [
+     0,
+     "Feels slow all day"
+    ]
+   ],
+   "say": [
+    "Here's how to tell if it's the battery.",
+    "The percentage drops all of a sudden,",
+    "the phone shuts off in the cold,",
+    "or it just feels slow all day."
+   ],
+   "at": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Check it yourself",
+   "steps": [
+    "Open Settings",
+    "Tap Battery",
+    "Tap Battery Health",
+    "Read Maximum Capacity"
+   ],
+   "say": [
+    "You can check it yourself.",
+    "Open Settings, tap Battery,",
+    "then Battery Health,",
+    "and read the Maximum Capacity."
+   ],
+   "at": [
+    1,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "choose",
+   "items": [
+    {
+     "ask": "80% or higher?",
+     "name": "You're good",
+     "color": "teal"
+    },
+    {
+     "ask": "Below 80%?",
+     "name": "Time to replace",
+     "color": "orange",
+     "photo": "iphone-battery-tool"
+    }
+   ],
+   "say": [
+    "Eighty percent or higher? You're still good.",
+    "Below eighty? It's time for a new battery."
+   ],
+   "at": [
+    0,
+    1
+   ]
+  },
+  {
+   "type": "photo",
+   "photo": "iphone-open",
+   "title": [
+    "Keep the phone.",
+    "Change the battery."
+   ],
+   "say": [
+    "A new battery can give your phone more good years."
+   ]
+  },
+  {
+   "type": "end",
+   "headline": [
+    "Battery dying?",
+    "We'll check it."
+   ],
+   "say": [
+    "Come see us at iFixandRepair, inside Walmart!"
+   ]
+  }
+ ],
+ "music": 2
 }

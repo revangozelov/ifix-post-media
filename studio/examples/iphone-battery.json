@@ -2,7 +2,7 @@
  "stores": ["swansea", "nkt", "warwick", "dartmouth"],
  "scenes": [
   {"type": "hook", "device": "phone", "fx": "battery", "say": ["iPhone dying before lunch?"]},
-  {"type": "rating", "title": "Is it the battery?", "color": "teal", "photo": "iphone-battery", "points": [[0, "Drops from 30% to zero"], [0, "Shuts off in the cold"], [0, "Feels slow all day"]],
+  {"type": "rating", "title": "Is it the battery?", "color": "teal", "photo": "iphone-battery", "points": [[0, "Percentage drops suddenly"], [0, "Shuts off in the cold"], [0, "Feels slow all day"]],
    "say": ["Here's how to tell if it's the battery.", "The percentage drops all of a sudden,", "the phone shuts off in the cold,", "or it just feels slow all day."], "at": [1, 2, 3]},
   {"type": "steps", "title": "Check it yourself", "steps": ["Open Settings", "Tap Battery", "Tap Battery Health", "Read Maximum Capacity"],
    "say": ["You can check it yourself.", "Open Settings, tap Battery,", "then Battery Health,", "and read the Maximum Capacity."], "at": [1, 1, 2, 3]},

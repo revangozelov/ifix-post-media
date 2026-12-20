@@ -1,11 +1,11 @@
 {
  "slug": "2026-12-26_laptop-flicker",
- "spec_sha": "450010747a5802f1",
+ "spec_sha": "46cac31a9f57e4f0",
  "ok": true,
  "duration": 30.1,
  "voice": "Jack John (ElevenLabs)",
  "script": "Laptop screen flickering or showing lines? Try the simple things first. Install any pending system updates, update the display driver, and check the refresh rate on an external monitor. Still flickering? Look for these signs. It flickers when you move the lid, you see lines or dark patches, or nothing above helped. A loose or damaged display cable can cause it. So can a damaged screen. A technician can tell which. Stop by iFixandRepair, inside Walmart!",
- "heard": "Laptop screen flickering or showing lines. Try the simple things first. Install any pending system updates, update the display driver, and check the refresh rate on an external monitor. Still flickering? Look for these signs. It flickers when you move the lid, you see lines or dark patches, or nothing above helped. A looser damage display cable can cause it, so can a damaged screen. A technician can tell which. Stop by iFix and repair inside Walmart.",
+ "heard": "Laptop screen flickering or showing lines? Try the simple things first, install any pending system updates, update the display driver, and check the refresh rate on an external monitor. Still flickering? Look for these signs. It flickers when you move the lid, you see lines or dark patches, or nothing above helped. A loose or damaged display cable can cause it, so can a damaged screen. A technician can tell which. by iFix and Repair inside Walmart.",
  "media": {
   "swansea": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-26_laptop-flicker-swansea.mp4",
   "nkt": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-26_laptop-flicker-nkt.mp4",

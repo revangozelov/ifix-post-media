@@ -1,0 +1,98 @@
+{
+ "stores": [
+  "swansea",
+  "nkt",
+  "warwick",
+  "dartmouth"
+ ],
+ "music": 2,
+ "scenes": [
+  {
+   "type": "hook",
+   "device": "laptop",
+   "fx": "none",
+   "say": [
+    "Laptop screen flickering or showing lines?"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Try this first",
+   "steps": [
+    "Install system updates",
+    "Update the display driver",
+    "Check the refresh rate"
+   ],
+   "say": [
+    "Try the simple things first.",
+    "Install any pending system updates,",
+    "update the display driver,",
+    "and check the refresh rate on an external monitor."
+   ],
+   "at": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "rating",
+   "title": "Still flickering?",
+   "color": "orange",
+   "device": "laptop",
+   "fx": "none",
+   "points": [
+    [
+     0,
+     "Flickers when you move the lid"
+    ],
+    [
+     0,
+     "Lines or dark patches"
+    ],
+    [
+     0,
+     "Nothing above helped"
+    ]
+   ],
+   "say": [
+    "Still flickering? Look for these signs.",
+    "It flickers when you move the lid,",
+    "you see lines or dark patches,",
+    "or nothing above helped."
+   ],
+   "at": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "A technician checks",
+   "steps": [
+    "The display cable",
+    "The screen itself"
+   ],
+   "say": [
+    "A technician can check the display cable,",
+    "and the screen itself, to find the cause."
+   ],
+   "at": [
+    0,
+    1
+   ]
+  },
+  {
+   "type": "end",
+   "headline": [
+    "Laptop screen",
+    "acting up?"
+   ],
+   "say": [
+    "Come see us at iFixandRepair, inside Walmart!"
+   ]
+  }
+ ]
+}

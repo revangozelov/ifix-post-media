@@ -1,0 +1,31 @@
+{
+ "title": "Sat Dec 26 · Apple Watch battery (real repair video)",
+ "at": "2026-12-26T11:00:00-05:00",
+ "type": "reel",
+ "preapproved": false,
+ "source": "owner-video",
+ "ai": false,
+ "targets": [
+  {
+   "store": "swansea",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-26_watch-battery-swansea.mp4",
+   "caption": "Apple Watch dying before lunch? ⌚🔋 Here's a real battery replacement from our bench: we open it carefully, swap in a new battery and test it on the charger. Stop by and we'll take a look!\n\n📍 iFixandRepair inside Walmart Swansea\n54 Cousineau Dr, Swansea, MA 02777\n🕘 Mon–Sat 9:30am–7:30pm, Sun 10am–6pm\n📞 (774) 529-1111\n\n#AppleWatch #BatteryReplacement #Swansea #iFixandRepair #Walmart"
+  },
+  {
+   "store": "nkt",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-26_watch-battery-nkt.mp4",
+   "caption": "Is your Apple Watch battery giving up early? ⌚ Watch our tech open it up, put in a new battery and power it back on. Stop by and we'll take a look!\n\n📍 iFixandRepair inside Walmart North Kingstown\n1031 Ten Rod Rd, North Kingstown, RI 02852\n🕘 Every day 10am–8pm\n📞 (401) 644-4426\n\n#AppleWatch #BatteryReplacement #NorthKingstown #iFixandRepair #Walmart"
+  },
+  {
+   "store": "warwick",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-26_watch-battery-warwick.mp4",
+   "caption": "Charging your Apple Watch twice a day? 🔋⌚ A worn battery could be the reason. Here's how we replace it, start to finish. Stop by and we'll take a look!\n\n📍 iFixandRepair inside Walmart Warwick\n650 Bald Hill Rd, Warwick, RI 02886\n🕘 Mon–Sat 9:30am–7:30pm, Sun 10am–6pm\n📞 (401) 666-0030\n\n#AppleWatch #BatteryReplacement #Warwick #iFixandRepair #Walmart"
+  },
+  {
+   "store": "dartmouth",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-26_watch-battery-dartmouth.mp4",
+   "caption": "Apple Watch won't last the day anymore? ⌚ See a real battery swap from our repair bench, from opening to the first power-on. Stop by and we'll take a look!\n\n📍 iFixandRepair inside Walmart North Dartmouth\n506 State Rd, North Dartmouth, MA 02747\n🕘 Mon–Sat 9:30am–7:30pm, Sun 10am–6pm\n📞 (508) 999-5900\n\n#AppleWatch #BatteryReplacement #Dartmouth #iFixandRepair #Walmart",
+   "ig": false
+  }
+ ]
+}

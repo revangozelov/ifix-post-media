@@ -1,0 +1,21 @@
+{
+ "title": "Sat Feb 20 · cracked iPhone screen (split B: North Kingstown, Dartmouth)",
+ "at": "2027-02-20T11:00:00-05:00",
+ "type": "reel",
+ "preapproved": false,
+ "source": "owner-video",
+ "ai": false,
+ "targets": [
+  {
+   "store": "nkt",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/02/2027-02-20_iphone-cracked-nkt.mp4",
+   "caption": "Look at this iPhone screen! 😬📱 Scratched and cracked all over. Watch us open it up and fit a brand-new screen. Stop by and we'll take a look!\n\n📍 iFixandRepair inside Walmart North Kingstown\n1031 Ten Rod Rd, North Kingstown, RI 02852\n🕘 Every day 10am–8pm\n📞 (401) 644-4426\n\n#iPhoneRepair #CrackedScreen #NorthKingstown #iFixandRepair #Walmart"
+  },
+  {
+   "store": "dartmouth",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/02/2027-02-20_iphone-cracked-dartmouth.mp4",
+   "caption": "This iPhone came in scratched and cracked 📱 See the repair: opened up, new screen in, and it powers on again. Stop by and we'll take a look!\n\n📍 iFixandRepair inside Walmart North Dartmouth\n506 State Rd, North Dartmouth, MA 02747\n🕘 Mon–Sat 9:30am–7:30pm, Sun 10am–6pm\n📞 (508) 999-5900\n\n#iPhoneRepair #CrackedScreen #Dartmouth #iFixandRepair #Walmart",
+   "ig": false
+  }
+ ]
+}

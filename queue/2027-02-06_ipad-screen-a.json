@@ -1,0 +1,20 @@
+{
+ "title": "Sat Feb 6 · iPad Air screen (split A: Swansea, Warwick)",
+ "at": "2027-02-06T11:00:00-05:00",
+ "type": "reel",
+ "preapproved": false,
+ "source": "owner-video",
+ "ai": false,
+ "targets": [
+  {
+   "store": "swansea",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/02/2027-02-06_ipad-air-screen-swansea.mp4",
+   "caption": "Cracked iPad Air screen? 📱 Watch the whole repair: heat, careful opening, new screen in, and it lights up again. Bring your iPad in and we'll check it!\n\n📍 iFixandRepair inside Walmart Swansea\n54 Cousineau Dr, Swansea, MA 02777\n🕘 Mon–Sat 9:30am–7:30pm, Sun 10am–6pm\n📞 (774) 529-1111\n\n#iPadRepair #ScreenRepair #Swansea #iFixandRepair #Walmart"
+  },
+  {
+   "store": "warwick",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/02/2027-02-06_ipad-air-screen-warwick.mp4",
+   "caption": "Here's what an iPad Air screen replacement really looks like 🛠️ From the old glass coming off to the new screen lighting up. Bring your iPad in and we'll check it!\n\n📍 iFixandRepair inside Walmart Warwick\n650 Bald Hill Rd, Warwick, RI 02886\n🕘 Mon–Sat 9:30am–7:30pm, Sun 10am–6pm\n📞 (401) 666-0030\n\n#iPadRepair #ScreenRepair #Warwick #iFixandRepair #Walmart"
+  }
+ ]
+}

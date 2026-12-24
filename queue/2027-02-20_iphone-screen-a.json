@@ -1,0 +1,20 @@
+{
+ "title": "Sat Feb 20 · iPhone screen (split A: Swansea, Warwick)",
+ "at": "2027-02-20T11:00:00-05:00",
+ "type": "reel",
+ "preapproved": false,
+ "source": "owner-video",
+ "ai": false,
+ "targets": [
+  {
+   "store": "swansea",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/02/2027-02-20_iphone-screen-swansea.mp4",
+   "caption": "iPhone screen acting up? 📱 Watch a real screen replacement: screws out, old screen off, new screen connected, and it lights up. Stop by and we'll take a look!\n\n📍 iFixandRepair inside Walmart Swansea\n54 Cousineau Dr, Swansea, MA 02777\n🕘 Mon–Sat 9:30am–7:30pm, Sun 10am–6pm\n📞 (774) 529-1111\n\n#iPhoneRepair #ScreenRepair #Swansea #iFixandRepair #Walmart"
+  },
+  {
+   "store": "warwick",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/02/2027-02-20_iphone-screen-warwick.mp4",
+   "caption": "Here's an iPhone screen replacement from start to finish 🛠️ Opened carefully, new screen in, tested before it goes home. Stop by and we'll take a look!\n\n📍 iFixandRepair inside Walmart Warwick\n650 Bald Hill Rd, Warwick, RI 02886\n🕘 Mon–Sat 9:30am–7:30pm, Sun 10am–6pm\n📞 (401) 666-0030\n\n#iPhoneRepair #ScreenRepair #Warwick #iFixandRepair #Walmart"
+  }
+ ]
+}

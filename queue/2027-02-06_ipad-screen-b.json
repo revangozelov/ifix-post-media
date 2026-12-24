@@ -1,0 +1,21 @@
+{
+ "title": "Sat Feb 6 · iPad screen (split B: North Kingstown, Dartmouth)",
+ "at": "2027-02-06T11:00:00-05:00",
+ "type": "reel",
+ "preapproved": false,
+ "source": "owner-video",
+ "ai": false,
+ "targets": [
+  {
+   "store": "nkt",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/02/2027-02-06_ipad-screen-nkt.mp4",
+   "caption": "Broken iPad screen? 📱 See how we open it like a book, disconnect the old screen and fit a new one. Bring your iPad in and we'll check it!\n\n📍 iFixandRepair inside Walmart North Kingstown\n1031 Ten Rod Rd, North Kingstown, RI 02852\n🕘 Every day 10am–8pm\n📞 (401) 644-4426\n\n#iPadRepair #ScreenRepair #NorthKingstown #iFixandRepair #Walmart"
+  },
+  {
+   "store": "dartmouth",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/02/2027-02-06_ipad-screen-dartmouth.mp4",
+   "caption": "A real iPad screen replacement from our bench 🛠️ Opened carefully, new screen in, clamped while the adhesive sets. Bring your iPad in and we'll check it!\n\n📍 iFixandRepair inside Walmart North Dartmouth\n506 State Rd, North Dartmouth, MA 02747\n🕘 Mon–Sat 9:30am–7:30pm, Sun 10am–6pm\n📞 (508) 999-5900\n\n#iPadRepair #ScreenRepair #Dartmouth #iFixandRepair #Walmart",
+   "ig": false
+  }
+ ]
+}

@@ -1,40 +1,15 @@
 {
- "updated": "2026-12-20T09:30:00-05:00",
+ "updated": "2026-12-25T10:30:00-05:00",
  "lessons_az": [
-  "Instagram-da reels (ortalama bal 1,66; 32 paylaşım) şəkildən (0,08; 25 paylaşım) xeyli güclüdür.",
-  "Eyni mətn 7 səhifəyə gedəndə nəticə sıfırdır: 7 kopyası olan 6 paylaşımın hamısında 0 bəyənmə, 0 şərh, 0 paylaşma.",
-  "Facebook-da reels (0,60; 48 paylaşım) və şəkil (0,50; 34 paylaşım) demək olar eynidir, ikisi də zəifdir.",
-  "Cümə günü ən yaxşıdır (1,67; 33 paylaşım), cümə axşamı ən zəif (0,23; 53 paylaşım). Bu hələ fərziyyədir.",
-  "Sahibin səsvermələri hələ yoxdur (0 bəyənmə, 0 bəyənməmə), buna görə sevilən mövzunu hələ bilmirik."
+  "Instagram-da reels (ortalama bal 2,44; 43 paylaşım) şəkildən (0,10; 30 paylaşım) xeyli güclüdür.",
+  "Facebook-da reels (0,58; 62 paylaşım) və şəkil (0,38; 40 paylaşım) hər ikisi zəifdir.",
+  "Eyni mətn 7 səhifəyə gedəndə nəticə çox vaxt sıfırdır: son 6 belə paylaşımda 0 bəyənmə, 0 şərh, 0 paylaşma.",
+  "Sahib 11 mövzuya səs verib: 5 bəyənilib (məsələn MacBook-da maye, şişmiş batareya), 6 bəyənilməyib. Bəyənilənlər 'nə etməməli' və təhlükəsizlik mövzularıdır; bu hələ fərziyyədir (11 səs).",
+  "Keyfiyyət yoxlaması: noutbuk videosunda ümumi noutbuk çəkilişi 4/10 aldı (1 paylaşım). Real şəkil lazımdır."
  ],
- "experiment_az": "Növbəti reelslərin hamısında ilk cümlə müştərinin problemi olur (məsələn: PS5 açıqdır, amma TV siqnal yoxdur deyir), xidmət siyahısı yox. Müqayisə: Instagram reelslərinin indiki ortası 1,66-dır (32 paylaşım); yeni reelslərin orta balı 5+ paylaşımdan sonra bundan yüksək olarsa, qaydaya çeviririk.",
- "experiment_en": "Next week every reel caption starts with the customer's problem in their own words (e.g. 'PS5 on, but the TV says no signal?'), never a service list. Compare the average score (likes + 2*comments + 3*shares) of these reels with the current Instagram reel average of 1.66 (32 posts); call it a lesson only after 5+ posts. Also keep last week's per-store first-line test running and judge it when its posts have results.",
+ "experiment_az": "Növbəti reelslərdən yarısında ilk kadr real stol/texnik şəklidir (problem və ya 'nə etməməli'), qalan yarısında studiya videosu. Müqayisə: Instagram reels ortası 2,44 (43 paylaşım). Hər qrupda 5+ paylaşımdan sonra qərar veririk.",
+ "experiment_en": "Next week, run 'what NOT to do / danger sign' hooks (liked by owner: macbook-liquid-alert, swollen-battery-signs) against plain how-to hooks. Tag each post in history.csv with [experiment: not-to-do] or [experiment: how-to]. Compare average score (likes + 2*comments + 3*shares) with the Instagram reel average of 2.44 (43 posts); call it a lesson only after 5+ posts per group. Keep first-line = customer's problem.",
  "ideas": [
-  {
-   "id": "cold-battery-shutdown",
-   "title_en": "Why phones die in the cold",
-   "title_az": "Telefon soyuqda niyə sönür",
-   "hook": "Phone at 30%, then suddenly off?",
-   "points": [
-    "Apple says iPhone is made to be used where the air is between 0 and 35 °C (32 to 95 °F).",
-    "Cold can temporarily shorten battery life and may make the phone turn off.",
-    "If it gets too cold, the phone might not charge or could stop charging.",
-    "A phone that shuts off in mild weather too may have a worn battery. Stop by and we will check it."
-   ],
-   "slot": "tue",
-   "format": "video",
-   "score": 8,
-   "why_az": "Qış gəlir, telefon soyuqda sönür. Batareya dəyişmə xidmətinə aparır.",
-   "needs_az": "",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "Apple Support",
-     "url": "https://support.apple.com/118431"
-    }
-   ]
-  },
   {
    "id": "charging-port-repair",
    "title_en": "Phone won't charge: check the port",
@@ -57,31 +32,6 @@
     {
      "name": "Apple Support",
      "url": "https://support.apple.com/108805"
-    }
-   ]
-  },
-  {
-   "id": "back-glass-repair",
-   "title_en": "Cracked back glass: what to know",
-   "title_az": "Təmir: Arxa şüşə",
-   "hook": "Back of your iPhone cracked?",
-   "points": [
-    "Apple says the glass can break if the iPhone is dropped on a hard surface.",
-    "Apple warns not to remove chipped or cracked glass shards without protection.",
-    "Our advice: do not pick at loose glass with bare fingers.",
-    "A repair shop can replace the cracked back glass."
-   ],
-   "slot": "tue",
-   "format": "real-video",
-   "score": 7,
-   "why_az": "Arxa şüşə çatlayanda çox adam nə edəcəyini bilmir. Arxa şüşə təmirinə aparır.",
-   "needs_az": "Texnik: çatlamış arxa şüşənin çıxarılıb yenisinin qoyulması, 15-20 san klip.",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "Apple Support",
-     "url": "https://support.apple.com/104942"
     }
    ]
   },
@@ -137,59 +87,6 @@
    ]
   },
   {
-   "id": "ps5-hdmi-repair",
-   "title_en": "PS5 shows no picture",
-   "title_az": "Təmir: PS5 HDMI portu",
-   "hook": "PS5 on, but the TV says no signal?",
-   "points": [
-    "Make sure the HDMI cable is firm at both ends, and try another cable and another TV port.",
-    "Plug the PS5 straight into the screen, with no soundbar in between.",
-    "Turn off the TV and PS5, unplug both, and wait 20 minutes.",
-    "iFixit says the HDMI port can be broken or dirty. If no cable, port or TV helps, have the console checked."
-   ],
-   "slot": "sat",
-   "format": "real-video",
-   "score": 8,
-   "why_az": "Bayramda konsol açılıb ekran görünməyəndə insanlar təşvişə düşür. PS5 HDMI təmirinə aparır.",
-   "needs_az": "Texnik: PS5-in HDMI portunun yaxın planı və dəyişdirilməsi, 15-20 san klip.",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "PlayStation Support",
-     "url": "https://www.playstation.com/en-us/support/hardware/ps5-picture-sound-issues/"
-    },
-    {
-     "name": "iFixit",
-     "url": "https://www.ifixit.com/Wiki/PlayStation_5_Black_Screen"
-    }
-   ]
-  },
-  {
-   "id": "switch-stick-drift",
-   "title_en": "Switch stick drifting? Try this first",
-   "title_az": "Təmir: Switch çubuğu",
-   "hook": "Character walks on its own?",
-   "points": [
-    "Take off any skins or covers from the controller, then calibrate the sticks.",
-    "Install the latest controller firmware and console update.",
-    "If the stick still misbehaves, Nintendo says the controller needs to be repaired."
-   ],
-   "slot": "sat",
-   "format": "real-video",
-   "score": 7,
-   "why_az": "Hədiyyə Switch-lər və yeni oyunlar. Joy-Con təmirinə aparır.",
-   "needs_az": "Texnik: Joy-Con-u stolda çəkən klip (ekranda personaj özbaşına gedir), sonra çubuğun dəyişməsi.",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "Nintendo Support",
-     "url": "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Troubleshooting/Joy-Con-Control-Sticks-Are-Not-Responding-or-Respond-Incorrectly-responsiveness-syndrome-or-so-called-drifting--1908347.html"
-    }
-   ]
-  },
-  {
    "id": "macbook-liquid-alert",
    "title_en": "Liquid alert on your MacBook",
    "title_az": "Təmir: MacBook-da maye xəbərdarlığı",
@@ -211,57 +108,6 @@
     {
      "name": "Apple Support",
      "url": "https://support.apple.com/120854"
-    }
-   ]
-  },
-  {
-   "id": "laptop-screen-flicker",
-   "title_en": "Windows laptop screen flickering",
-   "title_az": "Noutbuk ekranı titrəyir",
-   "hook": "Laptop screen flickers or has lines?",
-   "points": [
-    "First update the display driver and install pending system updates.",
-    "On an external monitor, a wrong refresh rate can look like flicker.",
-    "If it flickers when you move the lid, the internal display cable may be loose or damaged.",
-    "A damaged screen or failing graphics can also cause it, and a technician can tell which."
-   ],
-   "slot": "sat",
-   "format": "video",
-   "score": 7,
-   "why_az": "Noutbuk ekranı titrəyəndə çoxları proqram problemi sanır. Noutbuk ekranı təmirinə aparır.",
-   "needs_az": "",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "HP",
-     "url": "https://www.hp.com/us-en/tech-takes/laptops/troubleshooting/how-to-stop-laptop-screen-flickering.html"
-    }
-   ]
-  },
-  {
-   "id": "xbox-overheating",
-   "title_en": "Console shuts off while gaming",
-   "title_az": "Konsol oyun zamanı sönür",
-   "hook": "Xbox shuts off in the middle of a game?",
-   "points": [
-    "Hot air leaves through the top vent, so a blocked vent traps heat.",
-    "iFixit says to keep 4 to 6 inches of open space around the vents.",
-    "iFixit says dust build-up on the heatsink can trap heat.",
-    "Power off and unplug before cleaning, and take breaks in long sessions.",
-    "Still shutting off? Have a technician check the cooling."
-   ],
-   "slot": "sat",
-   "format": "video",
-   "score": 7,
-   "why_az": "Oyun ayları, konsollar qızır. Xbox və digər konsolların təmirinə aparır.",
-   "needs_az": "",
-   "added": "2026-12-20",
-   "used": "",
-   "sources": [
-    {
-     "name": "iFixit",
-     "url": "https://www.ifixit.com/Wiki/Xbox_Series_X_Overheating"
     }
    ]
   },
@@ -288,6 +134,160 @@
     {
      "name": "PlayStation Support",
      "url": "https://playstation.com/en-us/support/hardware/ps5-console-noise"
+    }
+   ]
+  },
+  {
+   "id": "iphone-camera-blurry",
+   "title_en": "Why iPhone photos look blurry",
+   "title_az": "Kamera şəkilləri niyə bulanıqdır",
+   "hook": "Photos suddenly blurry on your iPhone?",
+   "points": [
+    "Apple says to clean the camera lenses with a soft, slightly damp cloth that leaves no fibers, like a lens cloth.",
+    "Turn the phone off and unplug cables first. Do not use compressed air.",
+    "Remove any case, film or magnetic accessory near the camera, then test again.",
+    "Apple says damage around the camera, such as from a drop, may require a camera repair."
+   ],
+   "slot": "tue",
+   "format": "video",
+   "score": 7,
+   "why_az": "Qış tətillərində hamı şəkil çəkir, bulanıq kamera tez fərq olunur. Kamera linzası və kamera təmirinə aparır.",
+   "needs_az": "",
+   "added": "2026-12-25",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/101967"
+    }
+   ]
+  },
+  {
+   "id": "iphone-ghost-touch",
+   "title_en": "Screen taps things you never touched",
+   "title_az": "Təmir: Özbaşına toxunan ekran",
+   "hook": "Screen taps things you never touched?",
+   "points": [
+    "Restart the phone, clean the screen, and take off any case or screen protector.",
+    "Unplug accessories. If the problem stops, try a different cable, charger or outlet.",
+    "iFixit says minor cracks in the screen or bends in the housing are often behind touch problems.",
+    "iFixit says if you find damage, or software fixes do not help, replace the display."
+   ],
+   "slot": "tue",
+   "format": "real-video",
+   "score": 8,
+   "why_az": "Ekran özbaşına toxunur, insanlar proqram problemi sanır. Telefon ekranı təmirinə aparır.",
+   "needs_az": "Texnik: ekranı özbaşına toxunan telefonun klipi (ekran qeydi, müştəri məlumatı görünməsin), sonra ekranın dəyişdirilməsi, 15-20 san.",
+   "added": "2026-12-25",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/en-us/HT201406"
+    },
+    {
+     "name": "iFixit",
+     "url": "https://www.ifixit.com/Wiki/iPhone_Ghost_Touch"
+    }
+   ]
+  },
+  {
+   "id": "switch2-wont-charge",
+   "title_en": "Switch 2 won't charge: what to check",
+   "title_az": "Təmir: Switch 2 şarj olmur",
+   "hook": "Switch 2 won't charge?",
+   "points": [
+    "Unplug the adapter from the wall and console, wait 30 seconds, then hold POWER for 20 seconds to force a shut down.",
+    "Plug into a wall outlet, not a power strip, then into the console. Charge for at least 30 minutes.",
+    "Try the other USB-C port, on the top or bottom of the console.",
+    "Look inside both USB-C ports for bent metal. Nintendo says a damaged port means the console needs service."
+   ],
+   "slot": "sat",
+   "format": "real-video",
+   "score": 8,
+   "why_az": "Hədiyyə Switch 2-lər indi evlərdədir. USB-C portu və şarj problemi Switch təmirinə aparır.",
+   "needs_az": "Texnik: Switch 2-nin USB-C portunun yaxın planı (əyilmiş metal), sonra portun dəyişdirilməsi, 15-20 san.",
+   "added": "2026-12-25",
+   "used": "",
+   "sources": [
+    {
+     "name": "Nintendo Support",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68464"
+    }
+   ]
+  },
+  {
+   "id": "xbox-disc-wont-read",
+   "title_en": "Xbox won't read the game disc",
+   "title_az": "Xbox oyun diskini oxumur",
+   "hook": "Xbox won't read your game disc?",
+   "points": [
+    "Wipe the disc with a soft, clean, slightly damp cloth to remove dust.",
+    "Try the disc on another Xbox. If it works there and not on yours, your console has the issue; if it fails everywhere, the disc is likely bad.",
+    "Switch the power mode to Energy-Saving, hold the Xbox button on the console for about 10 seconds, then try again.",
+    "Do not force a stuck disc. If a clean disc still will not read on your console, have it checked."
+   ],
+   "slot": "sat",
+   "format": "video",
+   "score": 7,
+   "why_az": "Bayram hədiyyəsi oyunlar açılmayanda insanlar təşvişə düşür. Xbox və konsol təmirinə aparır.",
+   "needs_az": "",
+   "added": "2026-12-25",
+   "used": "",
+   "sources": [
+    {
+     "name": "iFixit",
+     "url": "https://www.ifixit.com/Wiki/Xbox_Series_X_Disc_Drive_Issues"
+    }
+   ]
+  },
+  {
+   "id": "macbook-service-recommended",
+   "title_en": "MacBook says Service Recommended",
+   "title_az": "MacBook-da batareya xəbərdarlığı",
+   "hook": "MacBook says Service Recommended?",
+   "points": [
+    "It means the battery holds less charge than when it was new, or is not working normally.",
+    "Check it in System Settings, Battery, then Battery Health.",
+    "Apple says you can safely continue to use your Mac.",
+    "If the shorter battery life bothers you, Apple says you can get the battery serviced."
+   ],
+   "slot": "thu",
+   "format": "video",
+   "score": 7,
+   "why_az": "MacBook sahibləri bu yazını görüb nə edəcəyini bilmir. MacBook batareya dəyişməsinə aparır.",
+   "needs_az": "",
+   "added": "2026-12-25",
+   "used": "",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/108376"
+    }
+   ]
+  },
+  {
+   "id": "laptop-black-screen-test",
+   "title_en": "Laptop screen black but still running",
+   "title_az": "Noutbukun ekranı qaradır, amma işləyir",
+   "hook": "Laptop screen black, but it's running?",
+   "points": [
+    "Listen for fans and look for lights. If it seems on, the screen may be the problem.",
+    "Test with an external monitor, and unplug other devices first.",
+    "iFixit says a faint glow on a black screen is a sign something still works.",
+    "If the monitor works but the laptop's own screen does not, the screen or its cable may need repair."
+   ],
+   "slot": "sat",
+   "format": "video",
+   "score": 7,
+   "why_az": "Noutbukun ekranı qaralanda çoxları noutbuk ölüb sanır. Noutbuk ekranı təmirinə aparır.",
+   "needs_az": "",
+   "added": "2026-12-25",
+   "used": "",
+   "sources": [
+    {
+     "name": "iFixit",
+     "url": "https://www.ifixit.com/Wiki/HP_Laptop_Black_Screen"
     }
    ]
   }

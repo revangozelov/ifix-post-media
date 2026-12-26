@@ -1,0 +1,16 @@
+{
+ "title": "Mon Dec 28 · We fix more than phones (image, Warwick Instagram only)",
+ "at": "2026-12-28T11:00:00-05:00",
+ "type": "image",
+ "preapproved": false,
+ "source": "owner-video",
+ "ai": false,
+ "targets": [
+  {
+   "store": "warwick",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-19_more-than-phones-ifix.jpg",
+   "caption": "Phones, tablets, laptops, game consoles: if it's broken, let us take a look. 🔧 Which device in your house needs a fix?\n\n📍 iFixandRepair inside Walmart Warwick\n650 Bald Hill Rd, Warwick, RI 02886\n🕘 Mon–Sat 9:30am–7:30pm, Sun 10am–6pm\n📞 (401) 666-0030\n\n#PhoneRepair #LaptopRepair #ConsoleRepair #Warwick #iFixandRepair",
+   "fb": false
+  }
+ ]
+}

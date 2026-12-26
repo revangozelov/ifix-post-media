@@ -1,0 +1,20 @@
+{
+ "title": "Tue Dec 29 · iPhone 13 Pro battery (Cellairis, moved from Metricool)",
+ "at": "2026-12-29T11:00:00-05:00",
+ "type": "reel",
+ "preapproved": true,
+ "source": "owner-video",
+ "ai": false,
+ "targets": [
+  {
+   "store": "cellairis",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-29_iphone13pro-batareya-cellairis-nsmithfield.mp4",
+   "caption": "🔋 Phone battery draining fast? A new battery can give it a fresh start for the new year. Here is a real iPhone 13 Pro battery replacement. Walk in today.\n📍 Cellairis — Inside Walmart North Smithfield, 7 Dowling Village Blvd, North Smithfield, RI 02896\n📞 (401) 677-9111\n#BatteryReplacement #iPhoneRepair #Cellairis #NorthSmithfield"
+  },
+  {
+   "store": "coventry",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-29_iphone13pro-batareya-cellairis-coventry.mp4",
+   "caption": "🔋 Phone battery draining fast? A new battery can give it a fresh start for the new year. Here is a real iPhone 13 Pro battery replacement. Walk in today.\n📍 Cellairis — Inside Walmart Coventry, 650 Centre of New England Blvd, Coventry, RI 02816\n📞 (401) 699-2825\n#BatteryReplacement #iPhoneRepair #Cellairis #Coventry"
+  }
+ ]
+}

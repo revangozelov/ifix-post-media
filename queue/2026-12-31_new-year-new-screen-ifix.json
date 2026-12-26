@@ -1,0 +1,20 @@
+{
+ "title": "Thu Dec 31 · New year, new screen (Swansea + NKT, moved from Metricool)",
+ "at": "2026-12-31T11:00:00-05:00",
+ "type": "image",
+ "preapproved": true,
+ "source": "owner-video",
+ "ai": true,
+ "targets": [
+  {
+   "store": "swansea",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-31_new-year-new-screen-ifix-v2.jpg",
+   "caption": "🎆 New year, new screen! Start 2027 fresh: screen and battery replacements, charging port cleaning, new cases and glass. Walk in today!\n📍 iFixandRepair – Inside Walmart Swansea, 54 Cousineau Dr, Swansea, MA 02777\n📞 (774) 529-1111\n#NewYear #PhoneRepair #ScreenRepair #iFixandRepair #Swansea"
+  },
+  {
+   "store": "nkt",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-31_new-year-new-screen-ifix-v2.jpg",
+   "caption": "🎆 New year, new screen! Start 2027 fresh: screen and battery replacements, charging port cleaning, new cases and glass. Walk in today!\n📍 iFixandRepair – Inside Walmart North Kingstown, 1031 Ten Rod Rd, North Kingstown, RI 02852\n📞 (401) 644-4426\n#NewYear #PhoneRepair #ScreenRepair #iFixandRepair #NorthKingstown"
+  }
+ ]
+}

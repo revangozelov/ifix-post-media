@@ -1,0 +1,20 @@
+{
+ "title": "Thu Dec 31 · Fresh start (Cellairis, moved from Metricool)",
+ "at": "2026-12-31T11:00:00-05:00",
+ "type": "image",
+ "preapproved": true,
+ "source": "owner-video",
+ "ai": true,
+ "targets": [
+  {
+   "store": "cellairis",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-31_new-year-cellairis.jpg",
+   "caption": "✨ Fresh start. New year, new screen, new case — see you at Cellairis inside Walmart North Smithfield.\n#NewYear #FreshStart #Cellairis #NorthSmithfield"
+  },
+  {
+   "store": "coventry",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-31_new-year-cellairis.jpg",
+   "caption": "✨ Fresh start. New year, new screen, new case.\n📍 Cellairis — Inside Walmart Coventry, 650 Centre of New England Blvd, Coventry, RI 02816\n📞 (401) 699-2825\n#NewYear #FreshStart #Cellairis #Coventry"
+  }
+ ]
+}

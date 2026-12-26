@@ -1,0 +1,20 @@
+{
+ "title": "Fri Jan 1 · Happy New Year (Dartmouth + Fall River, moved from Metricool)",
+ "at": "2027-01-01T09:00:00-05:00",
+ "type": "image",
+ "preapproved": true,
+ "source": "owner-video",
+ "ai": true,
+ "targets": [
+  {
+   "store": "dartmouth",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/01/2027-01-01_happy-new-year-ifix.jpg",
+   "caption": "🎆 Happy New Year 2027 from iFixandRepair, inside Walmart North Dartmouth! Thank you for an amazing 2026. See you in the new year. ✨\n#HappyNewYear #NewYear2027 #iFixandRepair #Dartmouth"
+  },
+  {
+   "store": "fallriver",
+   "media": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/01/2027-01-01_happy-new-year-ifix.jpg",
+   "caption": "🎆 Happy New Year 2027 from iFixandRepair, inside Walmart Fall River! Thank you for an amazing 2026. See you in the new year. ✨\n#HappyNewYear #NewYear2027 #iFixandRepair #FallRiver"
+  }
+ ]
+}

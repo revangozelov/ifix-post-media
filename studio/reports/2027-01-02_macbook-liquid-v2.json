@@ -1,0 +1,17 @@
+{
+ "slug": "2027-01-02_macbook-liquid-v2",
+ "spec_sha": "4b148f918b917aba",
+ "ok": true,
+ "duration": 30.5,
+ "voice": "Jack John (ElevenLabs)",
+ "script": "MacBook says liquid detected? Shut it down right away, unplug all power, and let it dry completely before using it. Just as important, here is what to skip. Don't charge while the port is wet. Don't use heat or compressed air. And skip the rice and cotton swabs. Still not right? A technician can look for liquid damage, check the USB-C port, and tell you which parts are safe to use. Come see us at iFixandRepair, inside Walmart!",
+ "heard": "MacBook says, liquid detected, shut it down right away, unplug all power, and let it dry completely before using it. Just as important, here's what to skip. Don't charge while the port's wet, don't use heat or compressed air, and skip the rice and cotton swabs. Still not right? A technician can look for liquid damage, check the USB-C port, and tell you which parts are safe to use. From CS at iFix and Repair, Inside Walmart.",
+ "media": {
+  "swansea": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/01/2027-01-02_macbook-liquid-v2-swansea.mp4",
+  "nkt": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/01/2027-01-02_macbook-liquid-v2-nkt.mp4",
+  "warwick": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/01/2027-01-02_macbook-liquid-v2-warwick.mp4",
+  "dartmouth": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/01/2027-01-02_macbook-liquid-v2-dartmouth.mp4",
+  "fallriver": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2027/01/2027-01-02_macbook-liquid-v2-fallriver.mp4"
+ },
+ "sheet": "studio/reports/2027-01-02_macbook-liquid-v2-sheet.jpg"
+}

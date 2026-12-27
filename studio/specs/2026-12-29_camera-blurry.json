@@ -1,0 +1,88 @@
+{
+ "stores": [
+  "fallriver"
+ ],
+ "music": 1,
+ "scenes": [
+  {
+   "type": "hook",
+   "device": "phone",
+   "fx": "none",
+   "say": [
+    "Photos suddenly blurry on your iPhone?"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Try this first",
+   "steps": [
+    "Turn it off, unplug cables",
+    "Wipe the lens with a soft cloth",
+    "Remove case or film by the camera"
+   ],
+   "say": [
+    "Start simple. Turn it off and unplug any cables.",
+    "Wipe the lens with a soft, lint-free cloth.",
+    "Then take off any case or film near the camera."
+   ],
+   "at": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "type": "rating",
+   "title": "Skip this",
+   "color": "red",
+   "device": "phone",
+   "fx": "none",
+   "points": [
+    [
+     0,
+     "Compressed air"
+    ],
+    [
+     0,
+     "Rough paper towels"
+    ],
+    [
+     0,
+     "Pressing hard on the lens"
+    ]
+   ],
+   "say": [
+    "And a few things not to do.",
+    "Don't use compressed air,",
+    "rough paper towels,",
+    "or press hard on the lens."
+   ],
+   "at": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "photo",
+   "photo": "iphone-open",
+   "title": [
+    "Still blurry?",
+    "Let us look."
+   ],
+   "say": [
+    "Still blurry, or hit by a drop? A camera repair may be needed."
+   ]
+  },
+  {
+   "type": "end",
+   "headline": [
+    "Blurry camera?",
+    "We'll check it."
+   ],
+   "say": [
+    "Come see us at iFixandRepair, inside Walmart!"
+   ]
+  }
+ ]
+}

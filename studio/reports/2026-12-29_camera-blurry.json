@@ -1,11 +1,11 @@
 {
  "slug": "2026-12-29_camera-blurry",
- "spec_sha": "0cd7b0cc0712d1bd",
+ "spec_sha": "2aa5591d00774f27",
  "ok": true,
- "duration": 26.2,
+ "duration": 27.6,
  "voice": "Jack John (ElevenLabs)",
  "script": "Photos suddenly blurry on your iPhone? Start simple. Turn it off and unplug any cables. Wipe the lens with a soft lens cloth. Then take off any case or film near the camera. And a few things not to do. Don't use compressed air, rough paper towels, or press hard on the lens. Still blurry, or hit by a drop? A camera repair may be needed. Come see us at iFixandRepair, inside Walmart!",
- "heard": "But photos suddenly blurry on your iPhone? Start simple. Turn it off and unplug any cables. Wipe the lens with a soft lens cloth, then take off any case or film near the camera. And a few things not to do. Don't use compressed air, rough paper towels, or press hard on the lens. Still blurry or hit by a drop? A camera repair may be needed. Come see us at iFix and Repair inside Walmart. Thanks for watching!",
+ "heard": "Photos suddenly blurry on your iPhone? Start simple. Turn it off and unplug any cables. Wipe the lens with a soft lens cloth, then take off any case or film near the camera. And a few things not to do. Don't use compressed air, rough paper towels, or press hard on the lens. Still blurry or hit by a drop? A camera repair may be needed? Come see us at iFix and Repair inside Walmart. You",
  "media": {
   "fallriver": "https://ifix-review-bot.ifix-review-bot.workers.dev/media/2026/12/2026-12-29_camera-blurry-fallriver.mp4"
  },

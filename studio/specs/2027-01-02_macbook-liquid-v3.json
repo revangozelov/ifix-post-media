@@ -1,0 +1,100 @@
+{
+ "stores": [
+  "swansea",
+  "nkt",
+  "warwick",
+  "dartmouth",
+  "fallriver"
+ ],
+ "music": 3,
+ "scenes": [
+  {
+   "type": "hook",
+   "device": "laptop",
+   "fx": "none",
+   "say": [
+    "MacBook says liquid detected?"
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "Do this first",
+   "steps": [
+    "Shut it down",
+    "Unplug all power",
+    "Let it dry fully"
+   ],
+   "say": [
+    "Shut it down right away,",
+    "unplug all power,",
+    "and let it dry completely before using it."
+   ],
+   "at": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "type": "rating",
+   "title": "Please don't",
+   "color": "red",
+   "device": "laptop",
+   "fx": "none",
+   "points": [
+    [
+     0,
+     "Charging a wet port"
+    ],
+    [
+     0,
+     "Heat or compressed air"
+    ],
+    [
+     0,
+     "Rice or cotton swabs"
+    ]
+   ],
+   "say": [
+    "Just as important, here is what to skip.",
+    "Don't charge while the port is wet.",
+    "Don't use heat or compressed air.",
+    "And skip the rice and cotton swabs."
+   ],
+   "at": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "steps",
+   "title": "A technician checks",
+   "steps": [
+    "For liquid damage",
+    "The USB-C port",
+    "Which parts are safe to use"
+   ],
+   "say": [
+    "Still not right? A technician can look for liquid damage,",
+    "check the USB-C port,",
+    "and tell you which parts are safe to use."
+   ],
+   "at": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "type": "end",
+   "headline": [
+    "MacBook",
+    "got wet?"
+   ],
+   "say": [
+    "Come see us at iFixandRepair, inside Walmart!"
+   ]
+  }
+ ]
+}

@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-25T10:30:00-05:00",
+ "updated": "2027-01-01T09:15:00-05:00",
  "lessons_az": [
-  "Instagram-da reels (ortalama bal 2,44; 43 paylaşım) şəkildən (0,10; 30 paylaşım) xeyli güclüdür.",
-  "Facebook-da reels (0,58; 62 paylaşım) və şəkil (0,38; 40 paylaşım) hər ikisi zəifdir.",
-  "Eyni mətn 7 səhifəyə gedəndə nəticə çox vaxt sıfırdır: son 6 belə paylaşımda 0 bəyənmə, 0 şərh, 0 paylaşma.",
-  "Sahib 11 mövzuya səs verib: 5 bəyənilib (məsələn MacBook-da maye, şişmiş batareya), 6 bəyənilməyib. Bəyənilənlər 'nə etməməli' və təhlükəsizlik mövzularıdır; bu hələ fərziyyədir (11 səs).",
-  "Keyfiyyət yoxlaması: noutbuk videosunda ümumi noutbuk çəkilişi 4/10 aldı (1 paylaşım). Real şəkil lazımdır."
+  "Instagram-da reels (ortalama bal 2,44; 43 paylaşım) şəkildən (0,10; 40 paylaşım) xeyli güclüdür.",
+  "Facebook-da reels (0,58; 62 paylaşım) və şəkil (0,29; 52 paylaşım) hər ikisi zəifdir.",
+  "Eyni mətn 7 səhifəyə gedəndə nəticə çox vaxt sıfırdır: qış məsləhətləri, bayram şəkilləri və 'eyni gün' reelsləri (hər biri 7 nüsxə) 0 bəyənmə, 0 şərh, 0 paylaşma aldı.",
+  "Son 6 keyfiyyət yoxlamasının 3-ü 'failed' oldu (4/10, 5/10, 7/10): səbəblər 'ən azı bir gün' kimi vaxt vədi və ümumi noutbuk rəsmi. Vaxt göstərmə, real şəkil qoy.",
+  "Sahib 11 mövzuya səs verib: 5 bəyənilib, 6 bəyənilməyib; bu hələ fərziyyədir (11 səs). Bəyənilənlər təhlükə və 'nə etməməli' mövzularıdır."
  ],
- "experiment_az": "Növbəti reelslərdən yarısında ilk kadr real stol/texnik şəklidir (problem və ya 'nə etməməli'), qalan yarısında studiya videosu. Müqayisə: Instagram reels ortası 2,44 (43 paylaşım). Hər qrupda 5+ paylaşımdan sonra qərar veririk.",
- "experiment_en": "Next week, run 'what NOT to do / danger sign' hooks (liked by owner: macbook-liquid-alert, swollen-battery-signs) against plain how-to hooks. Tag each post in history.csv with [experiment: not-to-do] or [experiment: how-to]. Compare average score (likes + 2*comments + 3*shares) with the Instagram reel average of 2.44 (43 posts); call it a lesson only after 5+ posts per group. Keep first-line = customer's problem.",
+ "experiment_az": "Növbəti reelslərdə ilk sətir dəqiq əlamət və ya xəta yazısı olsun (məs. 'MacBook says liquid detected?', 'PS5 blinking blue light') və ümumi 'problem var' cümləsi olmasın. Müqayisə: Instagram reels ortası 2,44 (43 paylaşım). Hər qrupda 5+ paylaşımdan sonra qərar veririk.",
+ "experiment_en": "Next week, open each reel with the exact symptom or on-screen message the customer sees (e.g. 'Liquid detected in your charging port?', 'PS5 stuck on a blinking blue light?') instead of a general problem line. Tag posts in history.csv with [experiment: exact-symptom] or [experiment: general-problem]. Compare average score (likes + 2*comments + 3*shares) per group with the Instagram reel average of 2.44 (43 posts); call it a lesson only after 5+ posts per group. Never state a drying or waiting time as a promise.",
  "ideas": [
   {
    "id": "charging-port-repair",
@@ -17,7 +17,7 @@
    "hook": "Phone won't charge anymore?",
    "points": [
     "Check the cable and adapter for damage and try another outlet.",
-    "Apple says to remove any debris from the charging port; go gently and never use metal or sharp tools.",
+    "Apple says to remove any debris from the charging port.",
     "If it still shows nothing, Apple says force restart and charge for half an hour more.",
     "Still nothing? The port itself may need a repair."
    ],
@@ -120,7 +120,7 @@
     "Sony says to keep at least 10 cm of space on each side of the console.",
     "Do not put it on a long-fibre carpet or rug.",
     "Before cleaning, unplug the AC power cable from the back.",
-    "Use a low-powered vacuum on the vents only; never open the console.",
+    "Sony says to use a low-powered vacuum cleaner to remove dust in and around the air vents.",
     "Sony says a louder fan during some games and apps is normal."
    ],
    "slot": "sat",
@@ -225,7 +225,7 @@
     "Wipe the disc with a soft, clean, slightly damp cloth to remove dust.",
     "Try the disc on another Xbox. If it works there and not on yours, your console has the issue; if it fails everywhere, the disc is likely bad.",
     "Switch the power mode to Energy-Saving, hold the Xbox button on the console for about 10 seconds, then try again.",
-    "Do not force a stuck disc. If a clean disc still will not read on your console, have it checked."
+    "If the disc reads on another Xbox but not on yours, the console is the likely problem."
    ],
    "slot": "sat",
    "format": "video",
@@ -290,6 +290,83 @@
      "url": "https://www.ifixit.com/Wiki/HP_Laptop_Black_Screen"
     }
    ]
+  },
+  {
+   "id": "iphone-liquid-detected-port",
+   "title_en": "Liquid detected in your charging port",
+   "title_az": "Təmir: Şarj portunda maye xəbərdarlığı",
+   "hook": "Liquid detected in your charging port?",
+   "points": [
+    "Apple says to unplug the cable from the iPhone and from the adapter or accessory.",
+    "Tap the phone gently against your hand with the connector facing down, and leave it in a dry spot with some airflow.",
+    "Do not reconnect the cable until both the phone and the cable are completely dry.",
+    "Apple says not to use heat or compressed air, and not to put cotton swabs, paper towels or rice in or around the phone.",
+    "If the alert shows up every time you connect a cable, Apple says the phone might need service."
+   ],
+   "slot": "tue",
+   "format": "real-video",
+   "score": 8,
+   "why_az": "Bu xəbərdarlıq qorxudur və insanlar nə etməli olduğunu bilmir; 'nə etməməli' mövzusu sahibin bəyəndiyi tipdir. Şarj portu təmirinə aparır.",
+   "needs_az": "Texnik: korroziya olmuş şarj portunun yaxın planı, sonra portun təmizlənməsi və ya dəyişdirilməsi, 15-20 san (müştəri məlumatı görünməsin).",
+   "sources": [
+    {
+     "name": "Apple Support",
+     "url": "https://support.apple.com/102643"
+    }
+   ],
+   "added": "2027-01-01",
+   "used": ""
+  },
+  {
+   "id": "ps5-blue-light",
+   "title_en": "PS5 stuck on a blinking blue light",
+   "title_az": "PS5 göy işıqda ilişib qalıb",
+   "hook": "PS5 stuck on a blinking blue light?",
+   "points": [
+    "Sony says if the light stays blue and does not change to solid white, the console is frozen.",
+    "First step from Sony: unplug the console.",
+    "Wait about 3 minutes, plug the console back in, and turn it on again.",
+    "If it keeps happening, Sony says to reinstall the console software using Safe Mode."
+   ],
+   "slot": "sat",
+   "format": "video",
+   "score": 7,
+   "why_az": "Bayramda alınan və ya çox oynanan PS5 açılmayanda insanlar təşvişə düşür. PlayStation təmirinə aparır.",
+   "needs_az": "",
+   "sources": [
+    {
+     "name": "PlayStation Support",
+     "url": "https://www.playstation.com/en-ca/support/hardware/ps5-ps4-power-indicator-lights/"
+    }
+   ],
+   "added": "2027-01-01",
+   "used": ""
+  },
+  {
+   "id": "iphone-screen-lines",
+   "title_en": "Colored lines on your iPhone screen",
+   "title_az": "Təmir: iPhone ekranında rəngli xətlər",
+   "hook": "Colored lines on your iPhone screen?",
+   "points": [
+    "iFixit says software is rarely the cause of lines, but a restart is the first thing to try.",
+    "Check whether a new screen protector is causing them; the lines should also be gone when the screen is off.",
+    "After a hard drop or a repair, the connection between the board and the display may not be solid.",
+    "iFixit says green or purple lines mean a replacement screen is a better bet.",
+    "If you find cable damage or cracks, or software fixes fail, iFixit says to replace the display."
+   ],
+   "slot": "tue",
+   "format": "real-video",
+   "score": 8,
+   "why_az": "Düşəndən sonra ekranda yaşıl və ya bənövşəyi xətt çıxır, insanlar telefonun ölü olduğunu düşünür. Telefon ekranı təmirinə aparır.",
+   "needs_az": "Texnik: xətli ekranı olan telefonun klipi, sonra ekranın dəyişdirilməsi, 15-20 san (müştəri məlumatı görünməsin).",
+   "sources": [
+    {
+     "name": "iFixit",
+     "url": "https://www.ifixit.com/Wiki/iPhone_Lines_on_Screen"
+    }
+   ],
+   "added": "2027-01-01",
+   "used": ""
   }
  ]
 }
